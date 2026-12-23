@@ -60,7 +60,7 @@ LID_IMAGE      = ""        # [browse] [when LID_ART=image] the picture to engrav
                            #   Use the Browse button in the Parameters panel,
                            #   or paste a FULL path ("/Users/you/Documents/logo.svg").
                            #   PNG/JPG are auto-traced to black-and-white
-                           #   shapes. Best with high-contrast, single-colour
+                           #   shapes. Best with high-contrast, single-color
                            #   art; photos won't trace well.
                            #   SVG: solid filled shapes work best; stroke-only
                            #   lines are ignored (convert strokes to paths).
@@ -109,7 +109,7 @@ SLIDER_CLEARANCE = 0.05    # mm sliding-fit gap between lid and box
                            #   vary: raise to 0.1-0.15 if the lid binds.
 
 # ---- 4. HEX PATTERN: optional honeycomb openings ----------------------
-HEX_PATTERN    = False     # True = honeycomb openings on lid + box floor (one grid centred on the box); False = flat solid lid and floor
+HEX_PATTERN    = False     # True = honeycomb openings on lid + box floor (one grid centered on the box); False = flat solid lid and floor
                            #   (like the original model); the engraved
                            #   name sits on a solid patch, no holes.
                            #   Each deck's honeycomb is generated and
@@ -268,14 +268,14 @@ GRIP_Y_POSITIONS = sorted(set([0.0] + DIVIDER_Y))
 
 
 def hex_lattice_points():
-    """Centres of the honeycomb cells, as ONE grid for the whole box.
+    """Centers of the honeycomb cells, as ONE grid for the whole box.
 
     The grid is anchored on the middle of the box (a hexagon sits exactly at
     X=0, Y=0), so the pattern mirrors left/right and front/back from the
-    centre -- with several decks it flows continuously across the dividers
+    center -- with several decks it flows continuously across the dividers
     instead of restarting in every deck. (A lattice anchored on a cell
-    centre is symmetric about both axes.) The cell spacing is the same as
-    the old per-deck grid: neighbours 2*HEX_SPACING apart, columns
+    center is symmetric about both axes.) The cell spacing is the same as
+    the old per-deck grid: neighbors 2*HEX_SPACING apart, columns
     sqrt(3)*HEX_SPACING apart, every other column shifted half a step."""
     r = HEX_SPACING
     dx = 3 ** 0.5 * r
@@ -330,7 +330,7 @@ def _floating_cells(points, art_faces):
 
 def make_multideck_hex_sketch(plane, exclude_wh=None, back_margin=0.0, keep_dividers=True,
                               art_faces=None):
-    """Honeycomb of hexagonal holes for the floor or lid: one grid centred on
+    """Honeycomb of hexagonal holes for the floor or lid: one grid centered on
     the box, trimmed to the card-cavity footprint, with every divider strip
     left solid (so holes never cut into the wall between decks).
     exclude_wh=(w,h) keeps a solid rectangle in the middle (the nameplate).
@@ -412,9 +412,9 @@ def _trace_raster_to_svg(path):
     # flatten onto white, so transparent areas read as background
     alpha = arr[..., 3:4] / 255.0
     rgb = arr[..., :3] * alpha + 255.0 * (1 - alpha)
-    grey = rgb @ np.array([0.299, 0.587, 0.114])
-    art = (grey < IMAGE_THRESHOLD) if IMAGE_DARK_IS_ART else (
-        (grey >= IMAGE_THRESHOLD) & (alpha[..., 0] > 0.5))
+    gray = rgb @ np.array([0.299, 0.587, 0.114])
+    art = (gray < IMAGE_THRESHOLD) if IMAGE_DARK_IS_ART else (
+        (gray >= IMAGE_THRESHOLD) & (alpha[..., 0] > 0.5))
     if art.sum() == 0 or art.all():
         raise ValueError(
             "Tracing found no usable shape (image is all one tone). Adjust "
@@ -446,7 +446,7 @@ _IMAGE_FACES = None      # cache: the image is loaded/traced once per run, not p
 
 def _load_image_faces():
     """Import the image (SVG, or PNG/JPG traced to SVG first), fit it to the
-    lid (times IMAGE_SCALE %), rotated by IMAGE_ROTATION and centred on the
+    lid (times IMAGE_SCALE %), rotated by IMAGE_ROTATION and centered on the
     origin. Returns a list of Faces in XY. Cached: building the lid asks for
     the image twice (to size the nameplate, then to engrave), and tracing a
     PNG is the slow part."""
@@ -484,7 +484,7 @@ def _build_image_faces():
     if bb.size.X <= 0 or bb.size.Y <= 0:
         raise ValueError("LID_IMAGE has zero size")
     # Largest uniform scale that fits the lid's usable top area: the pull tab
-    # end is kept clear (symmetrically, since the engraving is centred) and
+    # end is kept clear (symmetrically, since the engraving is centered) and
     # IMAGE_MARGIN is left around the edge. One factor for X and Y, so the
     # picture's proportions never change.
     avail_x = SLOT_LENGTH - 2 * GRIP_TAB - 2 * IMAGE_MARGIN
@@ -493,7 +493,7 @@ def _build_image_faces():
         raise ValueError("IMAGE_MARGIN is too large for this lid")
     k = min(avail_x / bb.size.X, avail_y / bb.size.Y) * (IMAGE_SCALE / 100.0)
     faces = [f.scale(k) for f in faces]
-    # re-measure and centre on the origin (a Shape scales about its own
+    # re-measure and center on the origin (a Shape scales about its own
     # origin, so centring before scaling would drift).
     ctr = b.Compound(faces).bounding_box().center()
     return [f.moved(b.Location((-ctr.X, -ctr.Y, 0))) for f in faces]
@@ -653,9 +653,9 @@ def build_lid(engrave):
     with make_slider() as slider:
 
         top_face_plane = b.Plane(slider.faces().sort_by(b.Axis.Z)[-1])
-        # Same centre as the box floor (the middle of the card cavities), so
+        # Same center as the box floor (the middle of the card cavities), so
         # the lid's honeycomb lines up with the floor's and the engraving is
-        # centred on the box -- not on the lid slab, whose centre sits
+        # centered on the box -- not on the lid slab, whose center sits
         # ~0.85 mm toward the pull tab.
         top_plane = b.Plane(origin=(0, 0, top_face_plane.origin.Z),
                             x_dir=top_face_plane.x_dir, z_dir=top_face_plane.z_dir)
@@ -694,12 +694,12 @@ def build_lid(engrave):
                   WALL_THICKNESS, mode=b.Mode.ADD)
             if LOCK_BUMP_HEIGHT > 0:
                 # Circular-segment bump: chord LOCK_BUMP_WIDTH on the lid's
-                # underside, LOCK_BUMP_HEIGHT deep. Its circle's centre sits
+                # underside, LOCK_BUMP_HEIGHT deep. Its circle's center sits
                 # (R - height) above the underside, so only the lower arc
                 # shows below the lid; the rest is hidden inside the lid.
                 r = (LOCK_BUMP_WIDTH ** 2 / 4 + LOCK_BUMP_HEIGHT ** 2) / (2 * LOCK_BUMP_HEIGHT)
-                centre_above_underside = r - LOCK_BUMP_HEIGHT
-                with b.Locations((0, 0, centre_above_underside - 0.5 * WALL_THICKNESS)):
+                center_above_underside = r - LOCK_BUMP_HEIGHT
+                with b.Locations((0, 0, center_above_underside - 0.5 * WALL_THICKNESS)):
                     b.Cylinder(r, TOTAL_WIDTH,
                                180, align=(b.Align.CENTER, b.Align.MIN, b.Align.CENTER),
                                mode=b.Mode.ADD, rotation=(-90, 0, 0))
