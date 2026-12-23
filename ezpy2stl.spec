@@ -20,7 +20,7 @@
 from PyInstaller.utils.hooks import collect_all
 
 # LICENSE and THIRD_PARTY_NOTICES.md ship inside the .app so redistributed
-# binaries carry their licence texts (regenerate the notices with
+# binaries carry their license texts (regenerate the notices with
 # tools/generate_notices.py whenever dependencies change).
 datas = [('frontend', 'frontend'), ('LICENSE', '.'), ('THIRD_PARTY_NOTICES.md', '.')]
 binaries = []

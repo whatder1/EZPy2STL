@@ -6,6 +6,10 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Changed
+- US spelling throughout ("license", "center", "color"), including the
+  generated `THIRD_PARTY_NOTICES.md` headings; regenerate it on the Mac.
+
+### Changed
 - The .app no longer bundles numpy's and scikit-learn's test suites (about
   800 data files and thousands of test modules nothing imports at run time).
 
@@ -144,7 +148,7 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 ### Added
 - Tests for the file-serving whitelist (path-escape attempts), the Host
   check, autosave, `/open-in-slicer`, and the build fast path.
-- Notices generator includes the bundled front-end libraries' licences.
+- Notices generator includes the bundled front-end libraries' licenses.
 
 ## [0.6.0]
 
