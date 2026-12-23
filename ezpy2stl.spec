@@ -41,7 +41,12 @@ hiddenimports = [
 # hidden imports, native binaries, or bundled data files that static
 # analysis would otherwise miss.
 for pkg in ('build123d', 'OCP', 'webview', 'lib3mf', 'PIL', 'potrace', 'certifi',
-            'manifold3d', 'numpy', 'sklearn'):
+            'manifold3d', 'numpy', 'sklearn',
+            # anyio loads its asyncio backend by string name at runtime. The
+            # contrib hook that normally finds it does not run if the build
+            # venv's pyinstaller-hooks-contrib install is damaged, and then
+            # every sync endpoint (even /healthz) fails in the frozen app.
+            'anyio'):
     pkg_datas, pkg_binaries, pkg_hiddenimports = collect_all(pkg)
     datas += pkg_datas
     binaries += pkg_binaries

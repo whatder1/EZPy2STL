@@ -327,16 +327,20 @@ def wait_for_server(timeout=10):
     own marker, so some other program that happens to be listening is
     never mistaken for it."""
     deadline = time.time() + timeout
+    last_error = None
 
     while time.time() < deadline:
         try:
             with urllib.request.urlopen(f"{URL}/healthz", timeout=0.5) as resp:
                 if json.loads(resp.read().decode("utf-8")).get("app") == "EZPy2STL":
                     return True
-        except (urllib.error.URLError, ConnectionError, ValueError, OSError):
-            pass
+        except (urllib.error.URLError, ConnectionError, ValueError, OSError) as exc:
+            last_error = exc
         time.sleep(0.1)
 
+    # Say why, so a half-working server (answers, but with an error) is not
+    # indistinguishable from one that never started.
+    logger.error(f"Last /healthz problem: {last_error!r}")
     return False
 
 

@@ -31,6 +31,9 @@ cat > "$CHECK" <<'PY'
 import build123d, lib3mf, numpy, manifold3d
 from PIL import Image
 import potrace
+# anyio loads its backend by name at runtime; the server dies without it.
+import anyio._core._eventloop as _ev
+_ev.get_async_backend("asyncio")
 print("bundle imports OK")
 PY
 if ! dist/EZPy2STL.app/Contents/MacOS/EZPy2STL --run-user-script "$CHECK"; then

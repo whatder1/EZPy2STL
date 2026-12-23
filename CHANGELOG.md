@@ -5,6 +5,13 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Fixed
+- The .app could build but quit ~10 s after launch ("Server did not start"):
+  anyio's asyncio backend (loaded by name at runtime) was missing from the
+  bundle, so every sync endpoint including `/healthz` returned a 500. The spec
+  now collects `anyio` itself instead of relying on a PyInstaller contrib hook,
+  and a failed startup logs the last `/healthz` problem.
+
 ### Added
 - **Mesh scripts.** `manifold3d` and `numpy` are now dependencies and are
   bundled in the .app, so scripts can build faceted models (knurling,
