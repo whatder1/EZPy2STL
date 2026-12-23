@@ -47,7 +47,16 @@ for pkg in ('build123d', 'OCP', 'webview', 'lib3mf', 'PIL', 'potrace', 'certifi'
             # venv's pyinstaller-hooks-contrib install is damaged, and then
             # every sync endpoint (even /healthz) fails in the frozen app.
             'anyio'):
-    pkg_datas, pkg_binaries, pkg_hiddenimports = collect_all(pkg)
+    if pkg in ('numpy', 'sklearn'):
+        # These two ship thousands of test modules/data files that nothing
+        # imports at run time; collecting them only slows the build. (Not
+        # numpy.testing, which scipy/sklearn do import.)
+        pkg_datas, pkg_binaries, pkg_hiddenimports = collect_all(
+            pkg,
+            filter_submodules=lambda name: '.tests' not in name and not name.endswith('.conftest'),
+            exclude_datas=['**/tests/**'])
+    else:
+        pkg_datas, pkg_binaries, pkg_hiddenimports = collect_all(pkg)
     datas += pkg_datas
     binaries += pkg_binaries
     hiddenimports += pkg_hiddenimports
