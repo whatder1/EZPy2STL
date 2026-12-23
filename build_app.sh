@@ -28,7 +28,7 @@ echo ""
 echo "Smoke-testing the bundle (the imports user scripts rely on)..."
 CHECK="$(mktemp -t ezpy2stl_check).py"
 cat > "$CHECK" <<'PY'
-import build123d, lib3mf, numpy
+import build123d, lib3mf, numpy, manifold3d
 from PIL import Image
 import potrace
 print("bundle imports OK")

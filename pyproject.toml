@@ -11,6 +11,8 @@ dependencies = [
     "pillow>=10.0",
     "potracer>=0.0.4",
     "certifi",
+    "manifold3d>=3.0.1",
+    "numpy",
 ]
 
 [project.optional-dependencies]

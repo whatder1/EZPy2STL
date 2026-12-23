@@ -5,6 +5,23 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Added
+- **Mesh scripts.** `manifold3d` and `numpy` are now dependencies and are
+  bundled in the .app, so scripts can build faceted models (knurling,
+  threads, lattices) with mesh booleans and write their own STL, the way
+  OpenSCAD does, instead of going through build123d's slower solid kernel.
+  New example and smoke tests: `tests/fixtures/mesh_example.py`,
+  `tests/test_mesh_script.py`. Scripts that write STL directly get no
+  STEP/3MF companions (those only come from `build123d.export_stl`).
+
+### Changed
+- `ezpy2stl.spec` collects `manifold3d`, `numpy` and `sklearn`. build123d 0.13
+  imports scikit-learn, whose `array_api_compat.numpy.fft` module PyInstaller
+  missed, so the bundle failed its import smoke test. `build_app.sh` now
+  smoke-tests `manifold3d` too.
+- `THIRD_PARTY_NOTICES.md` is stale (it also predates earlier dependency
+  bumps): regenerate it on the Mac that builds the app.
+
 ## [0.8.2]
 
 ### Added
