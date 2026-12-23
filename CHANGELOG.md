@@ -5,6 +5,10 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Changed
+- The .app no longer bundles numpy's and scikit-learn's test suites (about
+  800 data files and thousands of test modules nothing imports at run time).
+
 ### Fixed
 - The .app could build but quit ~10 s after launch ("Server did not start"):
   anyio's asyncio backend (loaded by name at runtime) was missing from the
