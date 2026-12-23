@@ -4,7 +4,7 @@ EZPy2STL is licensed under GPL-2.0-or-later (see `LICENSE`). The standalone `.ap
 
 PyInstaller's bootloader is GPL-2.0-or-later *with an exception* that permits distributing the frozen app under any licence.
 
-102 packages.
+119 packages.
 
 ## Summary
 
@@ -17,51 +17,66 @@ PyInstaller's bootloader is GPL-2.0-or-later *with an exception* that permits di
 | anyio | 4.15.1 | MIT |
 | anytree | 2.13.0 | Apache-2.0 |
 | asttokens | 3.0.2 | Apache 2.0 |
+| bd_materials | 0.2.5 | UNKNOWN - check manually |
 | bottle | 0.13.4 | MIT License |
-| build123d | 0.11.1 | Apache Software License |
-| cadquery-ocp-novtk | 7.9.3.1.1 | Apache Software License |
-| cadquery-ocp-proxy | 7.9.3.1.1 | Apache Software License |
-| certifi | 2026.7.22 | Mozilla Public License 2.0 (MPL 2.0) |
+| build123d | 0.14.0 | Apache Software License |
+| cadquery-ocp-novtk | 8.0.1.1.0 | Apache Software License |
+| cadquery-ocp-proxy | 8.0.1.1.0 | Apache Software License |
+| certifi | 2026.11.20 | Mozilla Public License 2.0 (MPL 2.0) |
 | charset-normalizer | 3.5.1 | MIT |
 | click | 8.5.0 | BSD-3-Clause |
-| cloudpickle | 3.1.2 | BSD License |
+| dataclasses-json | 0.6.7 | MIT License |
+| Deprecated | 3.0.1 | MIT |
 | detect-installer | 0.2.1 | 0BSD |
-| dnspython | 2.8.0 | ISC License (ISCL) |
+| dnspython | 2.9.2 | ISC |
 | email-validator | 2.3.0 | The Unlicense (Unlicense) |
 | executing | 2.2.1 | MIT License |
 | ezdxf | 1.4.4 | MIT License |
-| fastapi | 0.141.1 | MIT |
+| fastapi | 0.165.0 | MIT |
 | fastapi-cli | 0.0.32 | MIT |
 | fastapi-cloud-cli | 0.25.0 | MIT License |
 | fastar | 0.12.0 | MIT |
 | fonttools | 4.64.0 | MIT |
+| googleapis-common-protos | 1.76.0 | Apache-2.0 |
 | h11 | 0.16.0 | MIT License |
 | httpcore | 1.0.9 | BSD-3-Clause |
+| httpcore2 | 2.16.0 | BSD-3-Clause |
 | httptools | 0.8.0 | MIT |
 | httpx | 0.28.1 | BSD License |
+| httpx2 | 2.16.0 | BSD-3-Clause |
 | idna | 3.19 | BSD-3-Clause |
 | ipython | 9.17.1 | BSD-3-Clause |
 | ipython_pygments_lexers | 1.1.1 | BSD License |
 | jedi | 0.20.0 | MIT License |
 | Jinja2 | 3.1.6 | BSD License |
-| joblib | 1.6.0 | BSD-3-Clause |
 | lib3mf | 2.5.0 | BSD License |
 | macholib | 1.16.4 | MIT License |
+| manifold3d | 4.0.0 | Apache Software License |
 | markdown-it-py | 4.2.0 | MIT License |
 | MarkupSafe | 3.0.3 | BSD-3-Clause |
+| marshmallow | 3.26.2 | MIT License |
 | matplotlib-inline | 0.2.2 | BSD-3-Clause |
 | mdurl | 0.1.2 | MIT License |
-| mpmath | 1.3.0 | BSD License |
-| narwhals | 2.25.0 | MIT |
+| mypy_extensions | 1.1.0 | MIT |
 | numpy | 2.5.3 | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 |
-| ocp_gordon | 0.2.2 | Apache-2.0 |
-| ocpsvg | 0.6.0 | UNKNOWN - check manually |
+| ocp_gordon | 0.3.1 | Apache-2.0 |
+| ocpsvg | 0.7.0 | UNKNOWN - check manually |
+| opentelemetry-api | 1.45.2 | Apache-2.0 |
+| opentelemetry-exporter-http-transport | 0.66b2 | Apache-2.0 |
+| opentelemetry-exporter-otlp-common | 0.66b2 | Apache-2.0 |
+| opentelemetry-exporter-otlp-proto-common | 1.45.2 | Apache-2.0 |
+| opentelemetry-exporter-otlp-proto-http | 1.45.2 | Apache-2.0 |
+| opentelemetry-proto | 1.45.2 | Apache-2.0 |
+| opentelemetry-sdk | 1.45.2 | Apache-2.0 |
+| opentelemetry-semantic-conventions | 0.66b2 | Apache-2.0 |
 | packaging | 26.3 | Apache-2.0 OR BSD-2-Clause |
 | parso | 0.8.7 | MIT License |
 | pexpect | 4.9.0 | ISC License (ISCL) |
 | pillow | 13.0.0 | MIT-CMU |
+| platformdirs | 4.14.2 | MIT |
 | potracer | 0.0.4 | GNU General Public License v2 or later (GPLv2+) |
 | prompt_toolkit | 3.0.53 | BSD License |
+| protobuf | 7.36.2 | 3-Clause BSD License |
 | proxy_tools | 0.1.0 | MIT License |
 | psutil | 7.2.2 | BSD-3-Clause |
 | ptyprocess | 0.7.0 | ISC License (ISCL) |
@@ -70,9 +85,10 @@ PyInstaller's bootloader is GPL-2.0-or-later *with an exception* that permits di
 | pydantic-extra-types | 2.11.1 | MIT |
 | pydantic-settings | 2.15.0 | MIT |
 | pydantic_core | 2.46.5 | MIT |
+| pygltflib | 1.16.5 | MIT License |
 | Pygments | 2.21.0 | BSD-2-Clause |
-| pyinstaller | 6.22.2 | GNU General Public License v2 (GPLv2) |
-| pyinstaller-hooks-contrib | 2026.7 | Apache Software License; GNU General Public License v2 (GPLv2) |
+| pyinstaller | 6.22.3 | GNU General Public License v2 (GPLv2) |
+| pyinstaller-hooks-contrib | 2026.11 | Apache Software License; GNU General Public License v2 (GPLv2) |
 | pyobjc-core | 12.2.2 | MIT |
 | pyobjc-framework-Cocoa | 12.2.2 | MIT |
 | pyobjc-framework-Quartz | 12.2.2 | MIT |
@@ -88,7 +104,6 @@ PyInstaller's bootloader is GPL-2.0-or-later *with an exception* that permits di
 | rich | 15.0.0 | MIT License |
 | rich-toolkit | 0.20.4 | MIT |
 | rignore | 0.8.1 | MIT |
-| scikit-learn | 1.9.0 | BSD-3-Clause |
 | scipy | 1.18.1 | BSD License |
 | sentry-sdk | 2.68.1 | MIT |
 | setuptools | 84.2.1 | MIT |
@@ -98,11 +113,12 @@ PyInstaller's bootloader is GPL-2.0-or-later *with an exception* that permits di
 | svgelements | 1.9.6 | MIT License |
 | svgpathtools | 1.8.0 | MIT License |
 | svgwrite | 1.4.3 | MIT License |
-| sympy | 1.14.0 | BSD License |
-| threadpoolctl | 3.6.0 | BSD License |
+| threejs-materials | 1.2.5 | Apache-2.0 |
 | traitlets | 5.16.1 | BSD License |
 | trianglesolver | 1.2 | MIT License |
+| truststore | 0.10.5 | MIT |
 | typer | 0.27.2 | MIT |
+| typing-inspect | 0.9.0 | MIT License |
 | typing-inspection | 0.4.4 | MIT |
 | typing_extensions | 4.16.0 | PSF-2.0 |
 | urllib3 | 2.8.0 | MIT |
@@ -112,6 +128,7 @@ PyInstaller's bootloader is GPL-2.0-or-later *with an exception* that permits di
 | wcwidth | 0.8.3 | MIT |
 | webcolors | 24.8.0 | BSD License |
 | websockets | 17.1 | BSD-3-Clause |
+| wrapt | 2.5.2 | BSD-2-Clause |
 
 ## Full texts
 
@@ -702,6 +719,219 @@ Apache License
 
 </details>
 
+### bd_materials 0.2.5
+
+Licence: UNKNOWN - check manually
+Project: https://github.com/bernhard-42/bd_materials
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1.  Definitions.
+
+    "License" shall mean the terms and conditions for use, reproduction,
+    and distribution as defined by Sections 1 through 9 of this document.
+
+    "Licensor" shall mean the copyright owner or entity authorized by
+    the copyright owner that is granting the License.
+
+    "Legal Entity" shall mean the union of the acting entity and all
+    other entities that control, are controlled by, or are under common
+    control with that entity. For the purposes of this definition,
+    "control" means (i) the power, direct or indirect, to cause the
+    direction or management of such entity, whether by contract or
+    otherwise, or (ii) ownership of fifty percent (50%) or more of the
+    outstanding shares, or (iii) beneficial ownership of such entity.
+
+    "You" (or "Your") shall mean an individual or Legal Entity
+    exercising permissions granted by this License.
+
+    "Source" form shall mean the preferred form for making modifications,
+    including but not limited to software source code, documentation
+    source, and configuration files.
+
+    "Object" form shall mean any form resulting from mechanical
+    transformation or translation of a Source form, including but
+    not limited to compiled object code, generated documentation,
+    and conversions to other media types.
+
+    "Work" shall mean the work of authorship, whether in Source or
+    Object form, made available under the License, as indicated by a
+    copyright notice that is included in or attached to the work
+    (an example is provided in the Appendix below).
+
+    "Derivative Works" shall mean any work, whether in Source or Object
+    form, that is based on (or derived from) the Work and for which the
+    editorial revisions, annotations, elaborations, or other modifications
+    represent, as a whole, an original work of authorship. For the purposes
+    of this License, Derivative Works shall not include works that remain
+    separable from, or merely link (or bind by name) to the interfaces of,
+    the Work and Derivative Works thereof.
+
+    "Contribution" shall mean any work of authorship, including
+    the original version of the Work and any modifications or additions
+    to that Work or Derivative Works thereof, that is intentionally
+    submitted to Licensor for inclusion in the Work by the copyright owner
+    or by an individual or Legal Entity authorized to submit on behalf of
+    the copyright owner. For the purposes of this definition, "submitted"
+    means any form of electronic, verbal, or written communication sent
+    to the Licensor or its representatives, including but not limited to
+    communication on electronic mailing lists, source code control systems,
+    and issue tracking systems that are managed by, or on behalf of, the
+    Licensor for the purpose of discussing and improving the Work, but
+    excluding communication that is conspicuously marked or otherwise
+    designated in writing by the copyright owner as "Not a Contribution."
+
+    "Contributor" shall mean Licensor and any individual or Legal Entity
+    on behalf of whom a Contribution has been received by Licensor and
+    subsequently incorporated within the Work.
+
+2.  Grant of Copyright License. Subject to the terms and conditions of
+    this License, each Contributor hereby grants to You a perpetual,
+    worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+    copyright license to reproduce, prepare Derivative Works of,
+    publicly display, publicly perform, sublicense, and distribute the
+    Work and such Derivative Works in Source or Object form.
+
+3.  Grant of Patent License. Subject to the terms and conditions of
+    this License, each Contributor hereby grants to You a perpetual,
+    worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+    (except as stated in this section) patent license to make, have made,
+    use, offer to sell, sell, import, and otherwise transfer the Work,
+    where such license applies only to those patent claims licensable
+    by such Contributor that are necessarily infringed by their
+    Contribution(s) alone or by combination of their Contribution(s)
+    with the Work to which such Contribution(s) was submitted. If You
+    institute patent litigation against any entity (including a
+    cross-claim or counterclaim in a lawsuit) alleging that the Work
+    or a Contribution incorporated within the Work constitutes direct
+    or contributory patent infringement, then any patent licenses
+    granted to You under this License for that Work shall terminate
+    as of the date such litigation is filed.
+
+4.  Redistribution. You may reproduce and distribute copies of the
+    Work or Derivative Works thereof in any medium, with or without
+    modifications, and in Source or Object form, provided that You
+    meet the following conditions:
+
+    (a) You must give any other recipients of the Work or
+    Derivative Works a copy of this License; and
+
+    (b) You must cause any modified files to carry prominent notices
+    stating that You changed the files; and
+
+    (c) You must retain, in the Source form of any Derivative Works
+    that You distribute, all copyright, patent, trademark, and
+    attribution notices from the Source form of the Work,
+    excluding those notices that do not pertain to any part of
+    the Derivative Works; and
+
+    (d) If the Work includes a "NOTICE" text file as part of its
+    distribution, then any Derivative Works that You distribute must
+    include a readable copy of the attribution notices contained
+    within such NOTICE file, excluding those notices that do not
+    pertain to any part of the Derivative Works, in at least one
+    of the following places: within a NOTICE text file distributed
+    as part of the Derivative Works; within the Source form or
+    documentation, if provided along with the Derivative Works; or,
+    within a display generated by the Derivative Works, if and
+    wherever such third-party notices normally appear. The contents
+    of the NOTICE file are for informational purposes only and
+    do not modify the License. You may add Your own attribution
+    notices within Derivative Works that You distribute, alongside
+    or as an addendum to the NOTICE text from the Work, provided
+    that such additional attribution notices cannot be construed
+    as modifying the License.
+
+    You may add Your own copyright statement to Your modifications and
+    may provide additional or different license terms and conditions
+    for use, reproduction, or distribution of Your modifications, or
+    for any such Derivative Works as a whole, provided Your use,
+    reproduction, and distribution of the Work otherwise complies with
+    the conditions stated in this License.
+
+5.  Submission of Contributions. Unless You explicitly state otherwise,
+    any Contribution intentionally submitted for inclusion in the Work
+    by You to the Licensor shall be under the terms and conditions of
+    this License, without any additional terms or conditions.
+    Notwithstanding the above, nothing herein shall supersede or modify
+    the terms of any separate license agreement you may have executed
+    with Licensor regarding such Contributions.
+
+6.  Trademarks. This License does not grant permission to use the trade
+    names, trademarks, service marks, or product names of the Licensor,
+    except as required for reasonable and customary use in describing the
+    origin of the Work and reproducing the content of the NOTICE file.
+
+7.  Disclaimer of Warranty. Unless required by applicable law or
+    agreed to in writing, Licensor provides the Work (and each
+    Contributor provides its Contributions) on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+    implied, including, without limitation, any warranties or conditions
+    of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+    PARTICULAR PURPOSE. You are solely responsible for determining the
+    appropriateness of using or redistributing the Work and assume any
+    risks associated with Your exercise of permissions under this License.
+
+8.  Limitation of Liability. In no event and under no legal theory,
+    whether in tort (including negligence), contract, or otherwise,
+    unless required by applicable law (such as deliberate and grossly
+    negligent acts) or agreed to in writing, shall any Contributor be
+    liable to You for damages, including any direct, indirect, special,
+    incidental, or consequential damages of any character arising as a
+    result of this License or out of the use or inability to use the
+    Work (including but not limited to damages for loss of goodwill,
+    work stoppage, computer failure or malfunction, or any and all
+    other commercial damages or losses), even if such Contributor
+    has been advised of the possibility of such damages.
+
+9.  Accepting Warranty or Additional Liability. While redistributing
+    the Work or Derivative Works thereof, You may choose to offer,
+    and charge a fee for, acceptance of support, warranty, indemnity,
+    or other liability obligations and/or rights consistent with this
+    License. However, in accepting such obligations, You may act only
+    on Your own behalf and on Your sole responsibility, not on behalf
+    of any other Contributor, and only if You agree to indemnify,
+    defend, and hold each Contributor harmless for any liability
+    incurred by, or claims asserted against, such Contributor by reason
+    of your accepting any such warranty or additional liability.
+
+END OF TERMS AND CONDITIONS
+
+APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+Copyright 2026 Bernhard Walter
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
+
+</details>
+
 ### bottle 0.13.4
 
 Licence: MIT License
@@ -733,7 +963,7 @@ THE SOFTWARE.
 
 </details>
 
-### build123d 0.11.1
+### build123d 0.14.0
 
 Licence: Apache Software License
 Project: https://github.com/gumyr/build123d
@@ -929,7 +1159,7 @@ Apache License
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright [yyyy] [name of copyright owner]
+   Copyright 2022-2026 Roger Maitland and the build123d contributors
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -950,7 +1180,7 @@ Apache License
 
 ```
 build123d
-Copyright (c) 2022–2025 The build123d Contributors
+Copyright 2022-2026 Roger Maitland and the build123d contributors
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -964,19 +1194,32 @@ This project was originally derived from portions of the CadQuery codebase
 (https://github.com/CadQuery/cadquery) but has since been extensively
 refactored and restructured into an independent system.
 CadQuery is licensed under the Apache License, Version 2.0.
+
+-------------------------------------------------------------------------------
+
+This software makes use of or is based on facilities provided by the Open
+CASCADE Technology software (https://dev.opencascade.org), Copyright (c)
+OPEN CASCADE SAS and contributors, which it uses through separately
+distributed Python bindings. Open CASCADE Technology is licensed under the
+GNU Lesser General Public License version 2.1 with the Open CASCADE
+Exception version 1.0.
+
+build123d itself does not contain Open CASCADE Technology; it is installed
+as a dependency, in binary form, from the separately published bindings
+package, which carries its own licence notices.
 ```
 
 </details>
 
-### cadquery-ocp-novtk 7.9.3.1.1
+### cadquery-ocp-novtk 8.0.1.1.0
 
 Licence: Apache Software License
 
-### cadquery-ocp-proxy 7.9.3.1.1
+### cadquery-ocp-proxy 8.0.1.1.0
 
 Licence: Apache Software License
 
-### certifi 2026.7.22
+### certifi 2026.11.20
 
 Licence: Mozilla Public License 2.0 (MPL 2.0)
 Project: https://github.com/certifi/python-certifi
@@ -1081,46 +1324,68 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 </details>
 
-### cloudpickle 3.1.2
+### dataclasses-json 0.6.7
 
-Licence: BSD License
-Project: https://github.com/cloudpipe/cloudpickle
+Licence: MIT License
+Project: https://github.com/lidatong/dataclasses-json
 
 <details><summary>LICENSE</summary>
 
 ```
-This module was extracted from the `cloud` package, developed by
-PiCloud, Inc.
+MIT License
 
-Copyright (c) 2015, Cloudpickle contributors.
-Copyright (c) 2012, Regents of the University of California.
-Copyright (c) 2009 PiCloud, Inc. http://www.picloud.com.
-All rights reserved.
+Copyright (c) 2019 Charles Li and contributors
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions
-are met:
-    * Redistributions of source code must retain the above copyright
-      notice, this list of conditions and the following disclaimer.
-    * Redistributions in binary form must reproduce the above copyright
-      notice, this list of conditions and the following disclaimer in the
-      documentation and/or other materials provided with the distribution.
-    * Neither the name of the University of California, Berkeley nor the
-      names of its contributors may be used to endorse or promote
-      products derived from this software without specific prior written
-      permission.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
-TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
-PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
-LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
-NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+</details>
+
+### Deprecated 3.0.1
+
+Licence: MIT
+Project: https://github.com/laurent-laporte-pro/deprecated
+
+<details><summary>LICENSE.md</summary>
+
+```
+The MIT License (MIT)
+
+Copyright (c) 2017 Laurent LAPORTE
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 </details>
@@ -1148,9 +1413,9 @@ PERFORMANCE OF THIS SOFTWARE.
 
 </details>
 
-### dnspython 2.8.0
+### dnspython 2.9.2
 
-Licence: ISC License (ISCL)
+Licence: ISC
 Project: https://www.dnspython.org
 
 <details><summary>LICENSE</summary>
@@ -1300,7 +1565,7 @@ SOFTWARE.
 
 </details>
 
-### fastapi 0.141.1
+### fastapi 0.165.0
 
 Licence: MIT
 Project: https://github.com/fastapi/fastapi
@@ -1846,6 +2111,219 @@ SOFTWARE.
 
 </details>
 
+### googleapis-common-protos 1.76.0
+
+Licence: Apache-2.0
+Project: https://github.com/googleapis/google-cloud-python/tree/main/packages/googleapis-common-protos
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
 ### h11 0.16.0
 
 Licence: MIT License
@@ -1888,6 +2366,46 @@ Project: https://www.encode.io/httpcore
 <details><summary>LICENSE.md</summary>
 
 ```
+Copyright © 2020, [Encode OSS Ltd](https://www.encode.io/).
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+</details>
+
+### httpcore2 2.16.0
+
+Licence: BSD-3-Clause
+Project: https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md
+
+<details><summary>LICENSE.md</summary>
+
+```
+Copyright © 2026 to present Pydantic Services Inc. and individual contributors.
 Copyright © 2020, [Encode OSS Ltd](https://www.encode.io/).
 All rights reserved.
 
@@ -2015,6 +2533,31 @@ Project: https://github.com/encode/httpx/blob/master/CHANGELOG.md
 <details><summary>LICENSE.md</summary>
 
 ```
+Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+</details>
+
+### httpx2 2.16.0
+
+Licence: BSD-3-Clause
+Project: https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md
+
+<details><summary>LICENSE.md</summary>
+
+```
+Copyright © 2026 to present Pydantic Services Inc. and individual contributors.
 Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).
 All rights reserved.
 
@@ -2364,47 +2907,6 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 </details>
 
-### joblib 1.6.0
-
-Licence: BSD-3-Clause
-Project: https://joblib.readthedocs.io
-
-<details><summary>LICENSE.txt</summary>
-
-```
-BSD 3-Clause License
-
-Copyright (c) 2008-2021, The joblib developers.
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
-* Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-* Neither the name of the copyright holder nor the names of its
-  contributors may be used to endorse or promote products derived from
-  this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-```
-
-</details>
-
 ### lib3mf 2.5.0
 
 Licence: BSD License
@@ -2473,6 +2975,236 @@ Copyright 2010-2020 - Ronald Oussoren
  CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
  TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+</details>
+
+### manifold3d 4.0.0
+
+Licence: Apache Software License
+Project: https://github.com/elalish/manifold
+
+<details><summary>AUTHORS</summary>
+
+```
+# This is the list of Manifold's significant contributors.
+#
+# This does not necessarily list everyone who has contributed code,
+# especially since many employees of one corporation may be contributing.
+# To see the full list of contributors, see the revision history in
+# source control.
+Emmett Lalish <elalish>
+Chun Kit LAM <pca006132>
+Geoff deRosenroll <geoffder>
+Google LLC
+```
+
+</details>
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
 ```
 
 </details>
@@ -2579,6 +3311,37 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 </details>
 
+### marshmallow 3.26.2
+
+Licence: MIT License
+Project: https://marshmallow.readthedocs.io/en/latest/changelog.html
+
+<details><summary>LICENSE</summary>
+
+```
+Copyright Steven Loria and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+</details>
+
 ### matplotlib-inline 0.2.2
 
 Licence: BSD-3-Clause
@@ -2678,74 +3441,41 @@ IN THE SOFTWARE.
 
 </details>
 
-### mpmath 1.3.0
+### mypy_extensions 1.1.0
 
-Licence: BSD License
-Project: http://mpmath.org/
+Licence: MIT
+Project: https://github.com/python/mypy_extensions
 
 <details><summary>LICENSE</summary>
 
 ```
-Copyright (c) 2005-2021 Fredrik Johansson and mpmath contributors
+Mypy extensions are licensed under the terms of the MIT license, reproduced below.
 
-All rights reserved.
+= = = = =
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+The MIT License
 
-  a. Redistributions of source code must retain the above copyright notice,
-     this list of conditions and the following disclaimer.
-  b. Redistributions in binary form must reproduce the above copyright
-     notice, this list of conditions and the following disclaimer in the
-     documentation and/or other materials provided with the distribution.
-  c. Neither the name of the copyright holder nor the names of its
-     contributors may be used to endorse or promote products derived
-     from this software without specific prior written permission.
+Copyright (c) 2016-2017 Jukka Lehtosalo and contributors
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
-ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
-LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
-OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
-DAMAGE.
-```
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
 
-</details>
-
-### narwhals 2.25.0
-
-Licence: MIT
-Project: https://github.com/narwhals-dev/narwhals
-
-<details><summary>LICENSE.md</summary>
-
-```
-MIT License
-
-Copyright (c) 2024 to present, Marco Gorelli
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+= = = = =
 ```
 
 </details>
@@ -4679,7 +5409,7 @@ See <http://creativecommons.org/publicdomain/zero/1.0/>.
 
 </details>
 
-### ocp_gordon 0.2.2
+### ocp_gordon 0.3.1
 
 Licence: Apache-2.0
 Project: https://github.com/gongfan99/ocp_gordon
@@ -4752,9 +5482,1713 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
 </details>
 
-### ocpsvg 0.6.0
+### ocpsvg 0.7.0
 
 Licence: UNKNOWN - check manually
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-api 1.45.2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-exporter-http-transport 0.66b2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-http-transport
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-exporter-otlp-common 0.66b2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-common
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-exporter-otlp-proto-common 1.45.2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-common
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-exporter-otlp-proto-http 1.45.2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-http
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-proto 1.45.2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-proto
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-sdk 1.45.2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-sdk
+
+<details><summary>LICENSE</summary>
+
+```
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+</details>
+
+### opentelemetry-semantic-conventions 0.66b2
+
+Licence: Apache-2.0
+Project: https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-semantic-conventions
 
 <details><summary>LICENSE</summary>
 
@@ -6972,6 +9406,39 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 </details>
 
+### platformdirs 4.14.2
+
+Licence: MIT
+Project: https://platformdirs.readthedocs.io/en/latest/changelog.html
+
+<details><summary>LICENSE</summary>
+
+```
+MIT License
+
+Copyright (c) 2010-202x The platformdirs developers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+</details>
+
 ### potracer 0.0.4
 
 Licence: GNU General Public License v2 or later (GPLv2+)
@@ -7380,6 +9847,50 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 </details>
 
+### protobuf 7.36.2
+
+Licence: 3-Clause BSD License
+Project: https://developers.google.com/protocol-buffers/
+
+<details><summary>LICENSE</summary>
+
+```
+Copyright 2008 Google Inc.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Code generated by the Protocol Buffer compiler is owned by the owner
+of the input file used when generating it.  This code is not
+standalone and requires a support library to be linked with it.  This
+support library is itself covered by the above license.
+```
+
+</details>
+
 ### proxy_tools 0.1.0
 
 Licence: MIT License
@@ -7596,6 +10107,37 @@ Project: https://github.com/pydantic/pydantic
 The MIT License (MIT)
 
 Copyright (c) 2022 Samuel Colvin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+</details>
+
+### pygltflib 1.16.5
+
+Licence: MIT License
+Project: https://gitlab.com/dodgyville/pygltflib
+
+<details><summary>LICENSE</summary>
+
+```
+Copyright (c) 2018 Luke Miller
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -7958,7 +10500,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 </details>
 
-### pyinstaller 6.22.2
+### pyinstaller 6.22.3
 
 Licence: GNU General Public License v2 (GPLv2)
 Project: https://pyinstaller.org
@@ -8013,6 +10555,18 @@ Version 2.0.
 
 Run-time Hooks are in the directory
 ./PyInstaller/hooks/rthooks
+
+
+Additional Run-time Modules
+----------------------------------
+
+In addition to run-time hooks, PyInstaller may embed additional run-time
+modules in the final executable. At the time of writing, these include
+the splash-screen module (``pyi_splash``) and modules from utility package
+for run-time hooks (``_pyi_rth_utils``). All these files are licensed under
+the Apache License, Version 2.0, and are located in the following directory:
+
+./PyInstaller/fake-modules
 
 
 The PyInstaller.isolated submodule
@@ -8606,7 +11160,7 @@ SOFTWARE.
 
 </details>
 
-### pyinstaller-hooks-contrib 2026.7
+### pyinstaller-hooks-contrib 2026.11
 
 Licence: Apache Software License; GNU General Public License v2 (GPLv2)
 Project: https://github.com/pyinstaller/pyinstaller-hooks-contrib
@@ -9933,336 +12487,6 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-</details>
-
-### scikit-learn 1.9.0
-
-Licence: BSD-3-Clause
-Project: https://scikit-learn.org
-
-<details><summary>COPYING</summary>
-
-```
-BSD 3-Clause License
-
-Copyright (c) 2007-2026 The scikit-learn developers.
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
-* Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-* Neither the name of the copyright holder nor the names of its
-  contributors may be used to endorse or promote products derived from
-  this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-----
-
-This binary distribution of scikit-learn also bundles the following software:
-
-----
-
-Name: libomp runtime library
-Files: sklearn/.dylibs/libomp.dylib
-Availability: https://github.com/llvm/llvm-project
-
-==============================================================================
-The LLVM Project is under the Apache License v2.0 with LLVM Exceptions:
-==============================================================================
-
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
-
-    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-
-    1. Definitions.
-
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
-
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
-
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
-
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
-
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
-
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
-
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
-
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
-
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
-
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
-
-    2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
-
-    3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
-
-    4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
-
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
-
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
-
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
-
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
-
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
-
-    5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
-
-    6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
-
-    7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
-
-    8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
-
-    9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
-
-    END OF TERMS AND CONDITIONS
-
-    APPENDIX: How to apply the Apache License to your work.
-
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
-
-    Copyright [yyyy] [name of copyright owner]
-
-    Licensed under the Apache License, Version 2.0 (the "License");
-    you may not use this file except in compliance with the License.
-    You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-    Unless required by applicable law or agreed to in writing, software
-    distributed under the License is distributed on an "AS IS" BASIS,
-    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    See the License for the specific language governing permissions and
-    limitations under the License.
-
-
----- LLVM Exceptions to the Apache 2.0 License ----
-
-As an exception, if, as a result of your compiling your source code, portions
-of this Software are embedded into an Object form of such source code, you
-may redistribute such embedded portions in such Object form without complying
-with the conditions of Sections 4(a), 4(b) and 4(d) of the License.
-
-In addition, if you combine or link compiled forms of this Software with
-software that is licensed under the GPLv2 ("Combined Software") and if a
-court of competent jurisdiction determines that the patent provision (Section
-3), the indemnity provision (Section 9) or other Section of the License
-conflicts with the conditions of the GPLv2, you may retroactively and
-prospectively choose to deem waived or otherwise exclude such Section(s) of
-the License, but only in their entirety and only with respect to the Combined
-Software.
-
-==============================================================================
-Software from third parties included in the LLVM Project:
-==============================================================================
-The LLVM Project contains third party software which is under different license
-terms. All such code will be identified clearly using at least one of two
-mechanisms:
-1) It will be in a separate directory tree with its own `LICENSE.txt` or
-   `LICENSE` file at the top containing the specific license and restrictions
-   which apply to that software, or
-2) It will contain specific license and restriction terms at the top of every
-   file.
-
-==============================================================================
-Legacy LLVM License (https://llvm.org/docs/DeveloperPolicy.html#legacy):
-==============================================================================
-University of Illinois/NCSA
-Open Source License
-
-Copyright (c) 2003-2019 University of Illinois at Urbana-Champaign.
-All rights reserved.
-
-Developed by:
-
-    LLVM Team
-
-    University of Illinois at Urbana-Champaign
-
-    http://llvm.org
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of
-this software and associated documentation files (the "Software"), to deal with
-the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
-of the Software, and to permit persons to whom the Software is furnished to do
-so, subject to the following conditions:
-
-    * Redistributions of source code must retain the above copyright notice,
-      this list of conditions and the following disclaimers.
-
-    * Redistributions in binary form must reproduce the above copyright notice,
-      this list of conditions and the following disclaimers in the
-      documentation and/or other materials provided with the distribution.
-
-    * Neither the names of the LLVM Team, University of Illinois at
-      Urbana-Champaign, nor the names of its contributors may be used to
-      endorse or promote products derived from this Software without specific
-      prior written permission.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
-CONTRIBUTORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS WITH THE
 SOFTWARE.
 ```
 
@@ -12206,1589 +14430,204 @@ SONSTIGER VERWENDUNG DER SOFTWARE ENTSTANDEN.
 
 </details>
 
-### sympy 1.14.0
+### threejs-materials 1.2.5
 
-Licence: BSD License
-Project: https://sympy.org
-
-<details><summary>AUTHORS</summary>
-
-```
-All people who contributed to SymPy by sending at least a patch or
-more (in the order of the date of their first contribution), except
-those who explicitly didn't want to be mentioned. People with a * next
-to their names are not found in the metadata of the git history. This
-file is generated automatically by running `./bin/authors_update.py`.
-
-There are a total of 1371 authors.
-
-Ondřej Čertík <ondrej@certik.cz>
-Fabian Pedregosa <fabian@fseoane.net>
-Jurjen N.E. Bos <jnebos@gmail.com>
-Mateusz Paprocki <mattpap@gmail.com>
-*Marc-Etienne M.Leveille <protonyc@gmail.com>
-Brian Jorgensen <brian.jorgensen@gmail.com>
-Jason Gedge <inferno1386@gmail.com>
-Robert Schwarz <lethargo@googlemail.com>
-Pearu Peterson <pearu.peterson@gmail.com>
-Fredrik Johansson <fredrik.johansson@gmail.com>
-Chris Wu <chris.wu@gmail.com>
-*Ulrich Hecht <ulrich.hecht@gmail.com>
-Goutham Lakshminarayan <dl.goutham@gmail.com>
-David Lawrence <dmlawrence@gmail.com>
-Jaroslaw Tworek <dev.jrx@gmail.com>
-David Marek <h4wk.cz@gmail.com>
-Bernhard R. Link <brlink@debian.org>
-Andrej Tokarčík <androsis@gmail.com>
-Or Dvory <gidesa@gmail.com>
-Saroj Adhikari <adh.saroj@gmail.com>
-Pauli Virtanen <pav@iki.fi>
-Robert Kern <robert.kern@gmail.com>
-James Aspnes <aspnes@cs.yale.edu>
-Nimish Telang <ntelang@gmail.com>
-Abderrahim Kitouni <a.kitouni@gmail.com>
-Pan Peng <pengpanster@gmail.com>
-Friedrich Hagedorn <friedrich_h@gmx.de>
-Elrond der Elbenfuerst <elrond+sympy.org@samba-tng.org>
-Rizgar Mella <rizgar.mella@gmail.com>
-Felix Kaiser <felix.kaiser@fxkr.net>
-Roberto Nobrega <rwnobrega@gmail.com>
-David Roberts <dvdr18@gmail.com>
-Sebastian Krämer <basti.kr@gmail.com>
-Vinzent Steinberg <vinzent.steinberg@gmail.com>
-Riccardo Gori <goriccardo@gmail.com>
-Case Van Horsen <casevh@gmail.com>
-Stepan Roucka <stepan@roucka.eu>
-Ali Raza Syed <arsyed@gmail.com>
-Stefano Maggiolo <s.maggiolo@gmail.com>
-Robert Cimrman <cimrman3@ntc.zcu.cz>
-Bastian Weber <bastian.weber@gmx-topmail.de>
-Sebastian Krause <sebastian.krause@gmx.de>
-Sebastian Kreft <skreft@gmail.com>
-*Dan <coolg49964@gmail.com>
-Alan Bromborsky <abrombo@verizon.net>
-Boris Timokhin <qoqenator@gmail.com>
-Robert <average.programmer@gmail.com>
-Andy R. Terrel <aterrel@uchicago.edu>
-Hubert Tsang <intsangity@gmail.com>
-Konrad Meyer <konrad.meyer@gmail.com>
-Henrik Johansson <henjo2006@gmail.com>
-Priit Laes <plaes@plaes.org>
-Freddie Witherden <freddie@witherden.org>
-Brian E. Granger <ellisonbg@gmail.com>
-Andrew Straw <strawman@astraw.com>
-Kaifeng Zhu <cafeeee@gmail.com>
-Ted Horst <ted.horst@earthlink.net>
-Andrew Docherty <andrewd@maths.usyd.edu.au>
-Akshay Srinivasan <akshaysrinivasan@gmail.com>
-Aaron Meurer <asmeurer@gmail.com>
-Barry Wardell <barry.wardell@gmail.com>
-Tomasz Buchert <thinred@gmail.com>
-Vinay Kumar <gnulinooks@gmail.com>
-Johann Cohen-Tanugi <johann.cohentanugi@gmail.com>
-Jochen Voss <voss@seehuhn.de>
-Luke Peterson <hazelnusse@gmail.com>
-Chris Smith <smichr@gmail.com>
-Thomas Sidoti <TSidoti@gmail.com>
-Florian Mickler <florian@mickler.org>
-Nicolas Pourcelot <nicolas.pourcelot@gmail.com>
-Ben Goodrich <goodrich.ben@gmail.com>
-Toon Verstraelen <Toon.Verstraelen@UGent.be>
-Ronan Lamy <ronan.lamy@gmail.com>
-James Abbatiello <abbeyj@gmail.com>
-Ryan Krauss <ryanlists@gmail.com>
-Bill Flynn <wflynny@gmail.com>
-Kevin Goodsell <kevin-opensource@omegacrash.net>
-Jorn Baayen <jorn.baayen@gmail.com>
-Eh Tan <tan2tan2@gmail.com>
-Renato Coutinho <renato.coutinho@gmail.com>
-Oscar Benjamin <oscar.j.benjamin@gmail.com>
-Øyvind Jensen <jensen.oyvind@gmail.com>
-Julio Idichekop Filho <idichekop@yahoo.com.br>
-Łukasz Pankowski <lukpank@o2.pl>
-*Chu-Ching Huang <cchuang@mail.cgu.edu.tw>
-Fernando Perez <Fernando.Perez@berkeley.edu>
-Raffaele De Feo <alberthilbert@gmail.com>
-Christian Muise <christian.muise@gmail.com>
-Matt Curry <mattjcurry@gmail.com>
-Kazuo Thow <kazuo.thow@gmail.com>
-Christian Schubert <chr.schubert@gmx.de>
-Jezreel Ng <jezreel@gmail.com>
-James Pearson <xiong.chiamiov@gmail.com>
-Matthew Brett <matthew.brett@gmail.com>
-Addison Cugini <ajcugini@gmail.com>
-Nicholas J.S. Kinar <n.kinar@usask.ca>
-Harold Erbin <harold.erbin@gmail.com>
-Thomas Dixon <thom@thomdixon.org>
-Cristóvão Sousa <crisjss@gmail.com>
-Andre de Fortier Smit <freevryheid@gmail.com>
-Mark Dewing <markdewing@gmail.com>
-Alexey U. Gudchenko <proga@goodok.ru>
-Gary Kerr <gary.kerr@blueyonder.co.uk>
-Sherjil Ozair <sherjilozair@gmail.com>
-Oleksandr Gituliar <gituliar@gmail.com>
-Sean Vig <sean.v.775@gmail.com>
-Prafullkumar P. Tale <hector1618@gmail.com>
-Vladimir Perić <vlada.peric@gmail.com>
-Tom Bachmann <e_mc_h2@web.de>
-Yuri Karadzhov <yuri.karadzhov@gmail.com>
-Vladimir Lagunov <werehuman@gmail.com>
-Matthew Rocklin <mrocklin@cs.uchicago.edu>
-Saptarshi Mandal <sapta.iitkgp@gmail.com>
-Gilbert Gede <gilbertgede@gmail.com>
-Anatolii Koval <weralwolf@gmail.com>
-Tomo Lazovich <lazovich@gmail.com>
-Pavel Fedotov <fedotovp@gmail.com>
-Jack McCaffery <jpmccaffery@gmail.com>
-Jeremias Yehdegho <j.yehdegho@gmail.com>
-Kibeom Kim <kk1674@nyu.edu>
-Gregory Ksionda <ksiondag846@gmail.com>
-Tomáš Bambas <tomas.bambas@gmail.com>
-Raymond Wong <rayman_407@yahoo.com>
-Luca Weihs <astronomicalcuriosity@gmail.com>
-Shai 'Deshe' Wyborski <shaide@cs.huji.ac.il>
-Thomas Wiecki <thomas.wiecki@gmail.com>
-Óscar Nájera <najera.oscar@gmail.com>
-Mario Pernici <mario.pernici@gmail.com>
-Benjamin McDonald <mcdonald.ben@gmail.com>
-Sam Magura <samtheman132@gmail.com>
-Stefan Krastanov <krastanov.stefan@gmail.com>
-Bradley Froehle <brad.froehle@gmail.com>
-Min Ragan-Kelley <benjaminrk@gmail.com>
-Emma Hogan <ehogan@gemini.edu>
-Nikhil Sarda <diff.operator@gmail.com>
-Julien Rioux <julien.rioux@gmail.com>
-Roberto Colistete, Jr. <roberto.colistete@gmail.com>
-Raoul Bourquin <raoulb@bluewin.ch>
-Gert-Ludwig Ingold <gert.ingold@physik.uni-augsburg.de>
-Srinivas Vasudevan <srvasude@gmail.com>
-Jason Moore <moorepants@gmail.com>
-Miha Marolt <tloramus@gmail.com>
-Tim Lahey <tim.lahey@gmail.com>
-Luis Garcia <ppn.online@me.com>
-Matt Rajca <matt.rajca@me.com>
-David Li <l33tnerd.li@gmail.com>
-Alexandr Gudulin <alexandr.gudulin@gmail.com>
-Bilal Akhtar <bilalakhtar@ubuntu.com>
-Grzegorz Świrski <sognat@gmail.com>
-Matt Habel <habelinc@gmail.com>
-David Ju <Sgtmook314@gmail.com>
-Nichita Utiu <nikita.utiu+github@gmail.com>
-Nikolay Lazarov <qwerqwerqwer@abv.bg>
-Steve Anton <anxuiz.nx@gmail.com>
-Imran Ahmed Manzoor <imran.manzoor31@gmail.com>
-Ljubiša Moćić <3rdslasher@gmail.com>
-Piotr Korgul <p.korgul@gmail.com>
-Jim Zhang <Hyriodula@gmail.com>
-Sam Sleight <samuel.sleight@gmail.com>
-tborisova <ts.borisova3@gmail.com>
-Chancellor Arkantos <Chancellor_Arkantos@hotmail.co.uk>
-Stepan Simsa <simsa.st@gmail.com>
-Tobias Lenz <t_lenz94@web.de>
-Siddhanathan Shanmugam <siddhanathan@gmail.com>
-Tiffany Zhu <bubble.wubble.303@gmail.com>
-Tristan Hume <tris.hume@gmail.com>
-Alexey Subach <alexey.subach@gmail.com>
-Joan Creus <joan.creus.c@gmail.com>
-Geoffry Song <goffrie@gmail.com>
-Puneeth Chaganti <punchagan@gmail.com>
-Marcin Kostrzewa <>
-Natalia Nawara <fankalemura@gmail.com>
-vishal <vishal.panjwani15@gmail.com>
-Shruti Mangipudi <shruti2395@gmail.com>
-Davy Mao <e_equals_mass_speed_light_squared@hotmail.com>
-Swapnil Agarwal <swapnilag29@gmail.com>
-Dhia Kennouche <kendhia@gmail.com>
-jerryma1121 <jerryma1121@gmail.com>
-Joachim Durchholz <jo@durchholz.org>
-Martin Povišer <martin.povik@gmail.com>
-Siddhant Jain <getsiddhant@gmail.com>
-Kevin Hunter <hunteke@earlham.edu>
-Michael Mayorov <marchael@kb.csu.ru>
-Nathan Alison <nathan.f.alison@gmail.com>
-Christian Bühler <christian@cbuehler.de>
-Carsten Knoll <CarstenKnoll@gmx.de>
-Bharath M R <catchmrbharath@gmail.com>
-Matthias Toews <mat.toews@googlemail.com>
-Sergiu Ivanov <unlimitedscolobb@gmail.com>
-Jorge E. Cardona <jorgeecardona@gmail.com>
-Sanket Agarwal <sanket@sanketagarwal.com>
-Manoj Babu K. <manoj.babu2378@gmail.com>
-Sai Nikhil <tsnlegend@gmail.com>
-Aleksandar Makelov <amakelov@college.harvard.edu>
-Sachin Irukula <sachin.irukula@gmail.com>
-Raphael Michel <webmaster@raphaelmichel.de>
-Ashwini Oruganti <ashwini.oruganti@gmail.com>
-Andreas Klöckner <inform@tiker.net>
-Prateek Papriwal <papriwalprateek@gmail.com>
-Arpit Goyal <agmps18@gmail.com>
-Angadh Nanjangud <angadh.n@gmail.com>
-Comer Duncan <comer.duncan@gmail.com>
-Jens H. Nielsen <jenshnielsen@gmail.com>
-Joseph Dougherty <Github@JWDougherty.com>
-Elliot Marshall <Marshall2389@gmail.com>
-Guru Devanla <grdvnl@gmail.com>
-George Waksman <waksman@gwax.com>
-Alexandr Popov <alexandr.s.popov@gmail.com>
-Tarun Gaba <tarun.gaba7@gmail.com>
-Takafumi Arakaki <aka.tkf@gmail.com>
-Saurabh Jha <saurabh.jhaa@gmail.com>
-Rom le Clair <jacen.guardian@gmail.com>
-Angus Griffith <16sn6uv@gmail.com>
-Timothy Reluga <treluga@math.psu.edu>
-Brian Stephanik <xoedusk@gmail.com>
-Alexander Eberspächer <alex.eberspaecher@gmail.com>
-Sachin Joglekar <srjoglekar246@gmail.com>
-Tyler Pirtle <teeler@gmail.com>
-Vasily Povalyaev <vapovalyaev@gmail.com>
-Colleen Lee <colleenclee@gmail.com>
-Matthew Hoff <mhoff14@gmail.com>
-Niklas Thörne <notrupertthorne@gmail.com>
-Huijun Mai <m.maihuijun@gmail.com>
-Marek Šuppa <mr@shu.io>
-Ramana Venkata <idlike2dream@gmail.com>
-Prasoon Shukla <prasoon92.iitr@gmail.com>
-Stefen Yin <zqyin@ucdavis.edu>
-Thomas Hisch <t.hisch@gmail.com>
-Madeleine Ball <mpball@gmail.com>
-Mary Clark <mary.spriteling@gmail.com>
-Rishabh Dixit <rishabhdixit11@gmail.com>
-Manoj Kumar <manojkumarsivaraj334@gmail.com>
-Akshit Agarwal <akshit.jiit@gmail.com>
-CJ Carey <perimosocordiae@gmail.com>
-Patrick Lacasse <patrick.m.lacasse@gmail.com>
-Ananya H <ananyaha93@gmail.com>
-Tarang Patel <tarangrockr@gmail.com>
-Christopher Dembia <cld72@cornell.edu>
-Benjamin Fishbein <fishbeinb@gmail.com>
-Sean Ge <seange727@gmail.com>
-Amit Jamadagni <bitsjamadagni@gmail.com>
-Ankit Agrawal <aaaagrawal@iitb.ac.in>
-Björn Dahlgren <bjodah@gmail.com>
-Christophe Saint-Jean <christophe.saint-jean@univ-lr.fr>
-Demian Wassermann <demian@bwh.harvard.edu>
-Khagesh Patel <khageshpatel93@gmail.com>
-Stephen Loo <shikil@yahoo.com>
-hm <hacman0@gmail.com>
-Patrick Poitras <acebulf@gmail.com>
-Katja Sophie Hotz <katja.sophie.hotz@student.tuwien.ac.at>
-Varun Joshi <joshi.142@osu.edu>
-Chetna Gupta <cheta.gup@gmail.com>
-Thilina Rathnayake <thilinarmtb@gmail.com>
-Max Hutchinson <maxhutch@gmail.com>
-Shravas K Rao <shravas@gmail.com>
-Matthew Tadd <matt.tadd@gmail.com>
-Alexander Hirzel <alex@hirzel.us>
-Randy Heydon <randy.heydon@clockworklab.net>
-Oliver Lee <oliverzlee@gmail.com>
-Seshagiri Prabhu <seshagiriprabhu@gmail.com>
-Pradyumna <pradyu1993@gmail.com>
-Erik Welch <erik.n.welch@gmail.com>
-Eric Nelson <eric.the.red.XLII@gmail.com>
-Roland Puntaier <roland.puntaier@chello.at>
-Chris Conley <chrisconley15@gmail.com>
-Tim Swast <tswast@gmail.com>
-Dmitry Batkovich <batya239@gmail.com>
-Francesco Bonazzi <franz.bonazzi@gmail.com>
-Yuriy Demidov <iurii.demidov@gmail.com>
-Rick Muller <rpmuller@gmail.com>
-Manish Gill <gill.manish90@gmail.com>
-Markus Müller <markus.mueller.1.g@googlemail.com>
-Amit Saha <amitsaha.in@gmail.com>
-Jeremy <twobitlogic@gmail.com>
-QuaBoo <kisonchristian@gmail.com>
-Stefan van der Walt <stefan@sun.ac.za>
-David Joyner <wdjoyner@gmail.com>
-Lars Buitinck <larsmans@gmail.com>
-Alkiviadis G. Akritas <akritas@uth.gr>
-Vinit Ravishankar <vinit.ravishankar@gmail.com>
-Michael Boyle <michael.oliver.boyle@gmail.com>
-Heiner Kirchhoffer <Heiner.Kirchhoffer@gmail.com>
-Pablo Puente <ppuedom@gmail.com>
-James Fiedler <jrfiedler@gmail.com>
-Harsh Gupta <mail@hargup.in>
-Tuomas Airaksinen <tuomas.airaksinen@gmail.com>
-Paul Strickland <p.e.strickland@gmail.com>
-James Goppert <james.goppert@gmail.com>
-rathmann <rathmann.os@gmail.com>
-Avichal Dayal <avichal.dayal@gmail.com>
-Paul Scott <paul.scott@nicta.com.au>
-Shipra Banga <bangashipra@gmail.com>
-Pramod Ch <pramodch14@gmail.com>
-Akshay <akshaynukala95@gmail.com>
-Buck Shlegeris <buck2@bruceh15.anu.edu.au>
-Jonathan Miller <jdmiller93@gmail.com>
-Edward Schembor <eschemb1@jhu.edu>
-Rajath Shashidhara <rajaths.rajaths@gmail.com>
-Zamrath Nizam <zamiguy_ni@yahoo.com>
-Aditya Shah <adityashah30@gmail.com>
-Rajat Aggarwal <rajataggarwal1975@gmail.com>
-Sambuddha Basu <sammygamer@live.com>
-Zeel Shah <kshah215@gmail.com>
-Abhinav Chanda <abhinavchanda01@gmail.com>
-Jim Crist <crist042@umn.edu>
-Sudhanshu Mishra <mrsud94@gmail.com>
-Anurag Sharma <anurags92@gmail.com>
-Soumya Dipta Biswas <sdb1323@gmail.com>
-Sushant Hiray <hiraysushant@gmail.com>
-Ben Lucato <ben.lucato@gmail.com>
-Kunal Arora <kunalarora.135@gmail.com>
-Henry Gebhardt <hsggebhardt@gmail.com>
-Dammina Sahabandu <dmsahabandu@gmail.com>
-Manish Shukla <manish.shukla393@gmail>
-Ralph Bean <rbean@redhat.com>
-richierichrawr <richierichrawr@users.noreply.github.com>
-John Connor <john.theman.connor@gmail.com>
-Juan Luis Cano Rodríguez <juanlu001@gmail.com>
-Sahil Shekhawat <sahilshekhawat01@gmail.com>
-Kundan Kumar <kundankumar18581@gmail.com>
-Stas Kelvich <stanconn@gmail.com>
-sevaader <sevaader@gmail.com>
-Dhruvesh Vijay Parikh <parikhdhruvesh1@gmail.com>
-Venkatesh Halli <venkatesh.fatality@gmail.com>
-Lennart Fricke <lennart@die-frickes.eu>
-Vlad Seghete <vlad.seghete@gmail.com>
-Shashank Agarwal <shashank.agarwal94@gmail.com>
-carstimon <carstimon@gmail.com>
-Pierre Haessig <pierre.haessig@crans.org>
-Maciej Baranski <getrox.sc@gmail.com>
-Benjamin Gudehus <hastebrot@gmail.com>
-Faisal Anees <faisal.iiit@gmail.com>
-Mark Shoulson <mark@kli.org>
-Robert Johansson <jrjohansson@gmail.com>
-Kalevi Suominen <jksuom@gmail.com>
-Kaushik Varanasi <kaushik.varanasi1@gmail.com>
-Fawaz Alazemi <Mba7eth@gmail.com>
-Ambar Mehrotra <mehrotraambar@gmail.com>
-David P. Sanders <dpsanders@gmail.com>
-Peter Brady <petertbrady@gmail.com>
-John V. Siratt <jvsiratt@gmail.com>
-Sarwar Chahal <chahal.sarwar98@gmail.com>
-Nathan Woods <charlesnwoods@gmail.com>
-Colin B. Macdonald <cbm@m.fsf.org>
-Marcus Näslund <naslundx@gmail.com>
-Clemens Novak <clemens@familie-novak.net>
-Mridul Seth <seth.mridul@gmail.com>
-Craig A. Stoudt <craig.stoudt@gmail.com>
-Raj <raj454raj@gmail.com>
-Mihai A. Ionescu <ionescu.a.mihai@gmail.com>
-immerrr <immerrr@gmail.com>
-Chai Wah Wu <cwwuieee@gmail.com>
-Leonid Blouvshtein <leonidbl91@gmail.com>
-Peleg Michaeli <freepeleg@gmail.com>
-ck Lux <lux.r.ck@gmail.com>
-zsc347 <zsc347@gmail.com>
-Hamish Dickson <hamish.dickson@gmail.com>
-Michael Gallaspy <gallaspy.michael@gmail.com>
-Roman Inflianskas <infroma@gmail.com>
-Duane Nykamp <nykamp@umn.edu>
-Ted Dokos <tdokos@gmail.com>
-Sunny Aggarwal <sunnyaggarwal1994@gmail.com>
-Victor Brebenar <v.brebenar@gmail.com>
-Akshat Jain <akshat.jain@students.iiit.ac.in>
-Shivam Vats <shivamvats.iitkgp@gmail.com>
-Longqi Wang <iqgnol@gmail.com>
-Juan Felipe Osorio <jfosorio@gmail.com>
-Ray Cathcart <github@cathcart.us>
-Lukas Zorich <lukas.zorich@gmail.com>
-Eric Miller <emiller42@gmail.com>
-Cody Herbst <cyherbst@gmail.com>
-Nishith Shah <nishithshah.2211@gmail.com>
-Amit Kumar <dtu.amit@gmail.com>
-Yury G. Kudryashov <urkud.urkud@gmail.com>
-Guillaume Gay <contact@damcb.com>
-Mihir Wadwekar <m.mihirw@gmail.com>
-Tuan Manh Lai <laituan245@gmail.com>
-Asish Panda <asishrocks95@gmail.com>
-Darshan Chaudhary <deathbullet@gmail.com>
-Alec Kalinin <alec.kalinin@gmail.com>
-Ralf Stephan <ralf@ark.in-berlin.de>
-Aaditya Nair <aadityanair6494@gmail.com>
-Jayesh Lahori <jlahori92@gmail.com>
-Harshil Goel <harshil158@gmail.com>
-Luv Agarwal <agarwal.iiit@gmail.com>
-Jason Ly <jason.ly@gmail.com>
-Lokesh Sharma <lokeshhsharma@gmail.com>
-Sartaj Singh <singhsartaj94@gmail.com>
-Chris Swierczewski <cswiercz@gmail.com>
-Konstantin Togoi <konstantin.togoi@gmail.com>
-Param Singh <paramsingh258@gmail.com>
-Sumith Kulal <sumith1896@gmail.com>
-Juha Remes <jremes@outlook.com>
-Philippe Bouafia <philippe.bouafia@ensea.fr>
-Peter Schmidt <peter@peterjs.com>
-Jiaxing Liang <liangjiaxing57@gmail.com>
-Lucas Jones <lucas@lucasjones.co.uk>
-Gregory Ashton <gash789@gmail.com>
-Jennifer White <jcrw122@googlemail.com>
-Renato Orsino <renato.orsino@gmail.com>
-Alistair Lynn <arplynn@gmail.com>
-Govind Sahai <gsiitbhu@gmail.com>
-Adam Bloomston <adam@glitterfram.es>
-Kyle McDaniel <mcdanie5@illinois.edu>
-Nguyen Truong Duy <truongduy134@yahoo.com>
-Alex Lindsay <adlinds3@ncsu.edu>
-Mathew Chong <mathewchong.dev@gmail.com>
-Jason Siefken <siefkenj@gmail.com>
-Gaurav Dhingra <gauravdhingra.gxyd@gmail.com>
-Gao, Xiang <qasdfgtyuiop@gmail.com>
-Kevin Ventullo <kevin.ventullo@gmail.com>
-mao8 <thisisma08@gmail.com>
-Isuru Fernando <isuruf@gmail.com>
-Shivam Tyagi <shivam.tyagi.apm13@itbhu.ac.in>
-Richard Otis <richard.otis@outlook.com>
-Rich LaSota <rjlasota@gmail.com>
-dustyrockpyle <dustyrockpyle@gmail.com>
-Anton Akhmerov <anton.akhmerov@gmail.com>
-Michael Zingale <michael.zingale@stonybrook.edu>
-Chak-Pong Chung <chakpongchung@gmail.com>
-David T <derDavidT@users.noreply.github.com>
-Phil Ruffwind <rf@rufflewind.com>
-Sebastian Koslowski <koslowski@kit.edu>
-Kumar Krishna Agrawal <kumar.1994.14@gmail.com>
-Dustin Gadal <Dustin.Gadal@gmail.com>
-João Moura <operte@gmail.com>
-Yu Kobayashi <yukoba@accelart.jp>
-Shashank Kumar <shashank.kumar.apc13@iitbhu.ac.in>
-Timothy Cyrus <tcyrus@users.noreply.github.com>
-Devyani Kota <devyanikota@gmail.com>
-Keval Shah <kevalshah_96@yahoo.co.in>
-Dzhelil Rufat <drufat@caltech.edu>
-Pastafarianist <mr.pastafarianist@gmail.com>
-Sourav Singh <souravsingh@users.noreply.github.com>
-Jacob Garber <jgarber1@ualberta.ca>
-Vinay Singh <csvinay.d@gmail.com>
-GolimarOurHero <metalera94@hotmail.com>
-Prashant Tyagi <prashanttyagi221295@gmail.com>
-Matthew Davis <davisml.md@gmail.com>
-Tschijnmo TSCHAU <tschijnmotschau@gmail.com>
-Alexander Bentkamp <bentkamp@gmail.com>
-Jack Kemp <metaknightdrake-git@yahoo.co.uk>
-Kshitij Saraogi <KshitijSaraogi@gmail.com>
-Thomas Baruchel <baruchel@gmx.com>
-Nicolás Guarín-Zapata <nicoguarin@gmail.com>
-Jens Jørgen Mortensen <jj@smoerhul.dk>
-Sampad Kumar Saha <sampadsaha5@gmail.com>
-Eva Charlotte Mayer <eva-charlotte.mayer@posteo.de>
-Laura Domine <temigo@gmx.com>
-Justin Blythe <jblythe29@gmail.com>
-Meghana Madhyastha <meghana.madhyastha@gmail.com>
-Tanu Hari Dixit <tokencolour@gmail.com>
-Shekhar Prasad Rajak <shekharrajak@live.com>
-Aqnouch Mohammed <aqnouch.mohammed@gmail.com>
-Arafat Dad Khan <arafat.da.khan@gmail.com>
-Boris Atamanovskiy <shaomoron@gmail.com>
-Sam Tygier <sam.tygier@hep.manchester.ac.uk>
-Jai Luthra <me@jailuthra.in>
-Guo Xingjian <Seeker1995@gmail.com>
-Sandeep Veethu <sandeep.veethu@gmail.com>
-Archit Verma <architv07@gmail.com>
-Shubham Tibra <shubh.tibra@gmail.com>
-Ashutosh Saboo <ashutosh.saboo96@gmail.com>
-Michael S. Hansen <michael.hansen@nih.gov>
-Anish Shah <shah.anish07@gmail.com>
-Guillaume Jacquenot <guillaume.jacquenot@gmail.com>
-Bhautik Mavani <mavanibhautik@gmail.com>
-Michał Radwański <enedil.isildur@gmail.com>
-Jerry Li <jerry@jerryli.ca>
-Pablo Zubieta <pabloferz@yahoo.com.mx>
-Shivam Agarwal <knowthyself2503@gmail.com>
-Chaitanya Sai Alaparthi <achaitanyasai@gmail.com>
-Arihant Parsoya <parsoyaarihant@gmail.com>
-Ruslan Pisarev <rpisarev@cloudlinux.com>
-Akash Trehan <akash.trehan123@gmail.com>
-Nishant Nikhil <nishantiam@gmail.com>
-Vladimir Poluhsin <vovapolu@gmail.com>
-Akshay Nagar <awesomeay13@yahoo.com>
-James Brandon Milam <jmilam343@gmail.com>
-Abhinav Agarwal <abhinavagarwal1996@gmail.com>
-Rishabh Daal <rishabhdaal@gmail.com>
-Sanya Khurana <sanya@monica.in>
-Aman Deep <amandeep1024@gmail.com>
-Aravind Reddy <aravindreddy255@gmail.com>
-Abhishek Verma <iamvermaabhishek@gmail.com>
-Matthew Parnell <matt@parnmatt.co.uk>
-Thomas Hickman <Thomas.Hickman42@gmail.com>
-Akshay Siramdas <akshaysiramdas@gmail.com>
-YiDing Jiang <yidinggjiangg@gmail.com>
-Jatin Yadav <jatinyadav25@gmail.com>
-Matthew Thomas <mnmt@users.noreply.github.com>
-Rehas Sachdeva <aquannie@gmail.com>
-Michael Mueller <michaeldmueller7@gmail.com>
-Srajan Garg <srajan.garg@gmail.com>
-Prabhjot Singh <prabhjot.nith@gmail.com>
-Haruki Moriguchi <harukimoriguchi@gmail.com>
-Tom Gijselinck <tomgijselinck@gmail.com>
-Nitin Chaudhary <nitinmax1000@gmail.com>
-Alex Argunov <sajkoooo@gmail.com>
-Nathan Musoke <nathan.musoke@gmail.com>
-Abhishek Garg <abhishekgarg119@gmail.com>
-Dana Jacobsen <dana@acm.org>
-Vasiliy Dommes <vasdommes@gmail.com>
-Phillip Berndt <phillip.berndt@googlemail.com>
-Haimo Zhang <zh.hammer.dev@gmail.com>
-Anthony Scopatz <scopatz@gmail.com>
-bluebrook <perl4logic@gmail.com>
-Leonid Kovalev <leonidvkovalev@gmail.com>
-Josh Burkart <jburkart@gmail.com>
-Dimitra Konomi <t8130064@dias.aueb.gr>
-Christina Zografou <t8130048@dias.aueb.gr>
-Fiach Antaw <fiach.antaw+github@gmail.com>
-Langston Barrett <langston.barrett@gmail.com>
-Krit Karan <kritkaran.b13@iiits.in>
-G. D. McBain <gdmcbain@protonmail.com>
-Prempal Singh <prempal.42@gmail.com>
-Gabriel Orisaka <orisaka@gmail.com>
-Matthias Bussonnier <bussonniermatthias@gmail.com>
-rahuldan <rahul02013@gmail.com>
-Colin Marquardt <github@marquardt-home.de>
-Andrew Taber <andrew.e.taber@gmail.com>
-Yash Reddy <write2yashreddy@gmail.com>
-Peter Stangl <peter.stangl@ph.tum.de>
-elvis-sik <e.sikora@grad.ufsc.br>
-Nikos Karagiannakis <nikoskaragiannakis@gmail.com>
-Jainul Vaghasia <jainulvaghasia@gmail.com>
-Dennis Meckel <meckel@datenschuppen.de>
-Harshil Meena <harshil.7535@gmail.com>
-Micky <mickydroch@gmail.com>
-Nick Curtis <nicholas.curtis@uconn.edu>
-Michele Zaffalon <michele.zaffalon@gmail.com>
-Martha Giannoudovardi <maapxa@gmail.com>
-Devang Kulshreshtha <devang.kulshreshtha.cse14@itbhu.ac.in>
-Steph Papanik <spapanik21@gmail.com>
-Mohammad Sadeq Dousti <msdousti@gmail.com>
-Arif Ahmed <arif.ahmed.5.10.1995@gmail.com>
-Abdullah Javed Nesar <abduljaved1994@gmail.com>
-Lakshya Agrawal <zeeshan.lakshya@gmail.com>
-shruti <shrutishrm512@gmail.com>
-Rohit Rango <rohit.rango@gmail.com>
-Hong Xu <hong@topbug.net>
-Ivan Petuhov <ivan@ostrovok.ru>
-Alsheh <alsheh@rpi.edu>
-Marcel Stimberg <marcel.stimberg@ens.fr>
-Alexey Pakhocmhik <cool.Bakov@yandex.ru>
-Tommy Olofsson <tommy.olofsson.90@gmail.com>
-Zulfikar <zulfikar97@gmail.com>
-Blair Azzopardi <blairuk@gmail.com>
-Danny Hermes <daniel.j.hermes@gmail.com>
-Sergey Pestov <pestov-sa@yandex.ru>
-Mohit Chandra <mohit.chandra@research.iiit.ac.in>
-Karthik Chintapalli <karthik.chintapalli@students.iiit.ac.in>
-Marcin Briański <marcin.brianski@student.uj.edu.pl>
-andreo <andrey.torba@gmail.com>
-Flamy Owl <flamyowl@protonmail.ch>
-Yicong Guo <guoyicong100@gmail.com>
-Varun Garg <varun.garg03@gmail.com>
-Rishabh Madan <rishabhmadan96@gmail.com>
-Aditya Kapoor <aditya.kapoor.apm12@itbhu.ac.in>
-Karan Sharma <karan1276@gmail.com>
-Vedant Rathore <vedantr1998@gmail.com>
-Johan Blåbäck <johan_bluecreek@riseup.net>
-Pranjal Tale <pranjaltale16@gmail.com>
-Jason Tokayer <jason.tokayer@gmail.com>
-Raghav Jajodia <jajodia.raghav@gmail.com>
-Rajat Thakur <rajatthakur1997@gmail.com>
-Dhruv Bhanushali <dhruv_b@live.com>
-Anjul Kumar Tyagi <anjul.ten@gmail.com>
-Barun Parruck <barun.parruck@gmail.com>
-Bao Chau <chauquocbao0907@gmail.com>
-Tanay Agrawal <tanay_agrawal@hotmail.com>
-Ranjith Kumar <ranjith.dakshana2015@gmail.com>
-Shikhar Makhija <shikharmakhija2@gmail.com>
-Yathartha Joshi <yathartha32@gmail.com>
-Valeriia Gladkova <valeriia.gladkova@gmail.com>
-Sagar Bharadwaj <sagarbharadwaj50@gmail.com>
-Daniel Mahler <dmahler@gmail.com>
-Ka Yi <chua.kayi@yahoo.com.sg>
-Rishat Iskhakov <iskhakov@frtk.ru>
-Szymon Mieszczak <szymon.mieszczak@gmail.com>
-Sachin Agarwal <sachinagarwal0499@gmail.com>
-Priyank Patel <pspbot7@gmail.com>
-Satya Prakash Dwibedi <akash581050@gmail.com>
-tools4origins <tools4origins@gmail.com>
-Nico Schlömer <nico.schloemer@gmail.com>
-Fermi Paradox <FermiParadox@users.noreply.github.com>
-Ekansh Purohit <purohit.e15@gmail.com>
-Vedarth Sharma <vedarth.sharma@gmail.com>
-Peeyush Kushwaha <peeyush.p97@gmail.com>
-Jayjayyy <vfhsln8s3l4b87t4c3@byom.de>
-Christopher J. Wright <cjwright4242gh@gmail.com>
-Jakub Wilk <jwilk@jwilk.net>
-Mauro Garavello <mauro.garavello@unimib.it>
-Chris Tefer <ctefer@gmail.com>
-Shikhar Jaiswal <jaiswalshikhar87@gmail.com>
-Chiu-Hsiang Hsu <wdv4758h@gmail.com>
-Carlos Cordoba <ccordoba12@gmail.com>
-Fabian Ball <fabian.ball@kit.edu>
-Yerniyaz <yerniyaz.nurgabylov@nu.edu.kz>
-Christiano Anderson <canderson@riseup.net>
-Robin Neatherway <robin.neatherway@gmail.com>
-Thomas Hunt <thomashunt13@gmail.com>
-Theodore Han <theodorehan@hotmail.com>
-Duc-Minh Phan <alephvn@gmail.com>
-Lejla Metohajrova <l.metohajrova@gmail.com>
-Samyak Jain <samyak.jain2016a@vitstudent.ac.in>
-Aditya Rohan <riyuzakiiitk@gmail.com>
-Vincent Delecroix <vincent.delecroix@labri.fr>
-Michael Sparapany <msparapa@purdue.edu>
-Harsh Jain <harshjniitr@gmail.com>
-Nathan Goldbaum <ngoldbau@illinois.edu>
-latot <felipematas@yahoo.com>
-Kenneth Lyons <ixjlyons@gmail.com>
-Stan Schymanski <stan.schymanski@env.ethz.ch>
-David Daly <david.daly12@kzoo.edu>
-Ayush Shridhar <ayush.shridhar1999@gmail.com>
-Javed Nissar <javednissar@gmail.com>
-Jiri Kuncar <jiri.kuncar@gmail.com>
-vedantc98 <vedantc98@gmail.com>
-Rupesh Harode <rupeshharode@gmail.com>
-Rob Zinkov <rob@zinkov.com>
-James Harrop <ebc121@gmail.com>
-James Taylor <user234683@tutanota.com>
-Ishan Joshi <ishanaj98@gmail.com>
-Marco Mancini <marco.mancini@obspm.fr>
-Boris Ettinger <ettinger.boris@gmail.com>
-Micah Fitch <micahscopes@gmail.com>
-Daniel Wennberg <daniel.wennberg@gmail.com>
-ylemkimon <ylemkimon@naver.com>
-Akash Vaish <akash.9712@gmail.com>
-Peter Enenkel <peter.enenkel+git@gmail.com>
-Waldir Pimenta <waldyrious@gmail.com>
-Jithin D. George <jithindgeorge93@gmail.com>
-Lev Chelyadinov <leva181777@gmail.com>
-Lucas Wiman <lucas.wiman@gmail.com>
-Rhea Parekh <rheaparekh12@gmail.com>
-James Cotton <peabody124@gmail.com>
-Robert Pollak <robert.pollak@posteo.net>
-anca-mc <anca-mc@users.noreply.github.com>
-Sourav Ghosh <souravghosh2197@gmail.com>
-Jonathan Allan <jjallan@users.noreply.github.com>
-Nikhil Pappu <nkhlpappu@gmail.com>
-Ethan Ward <etkewa@gmail.com>
-Cezary Marczak <zeddq1@gmail.com>
-dps7ud <dps7ud@virginia.edu>
-Nilabja Bhattacharya <nilabja10201992@gmail.com>
-Itay4 <31018228+Itay4@users.noreply.github.com>
-Poom Chiarawongse <eight1911@gmail.com>
-Yang Yang <wdscxsj@gmail.com>
-Cavendish McKay <cmckay@tachycline.com>
-Bradley Gannon <bradley.m.gannon@gmail.com>
-B McG <bmcg0890@gmail.com>
-Rob Drynkin <rob.drynkin@gmail.com>
-Seth Ebner <murgrehk@gmail.com>
-Akash Kundu <sk.sayakkundu1997@gmail.com>
-Mark Jeromin <mark.jeromin@sysfrog.net>
-Roberto Díaz Pérez <r.r.1994a@gmail.com>
-Gleb Siroki <g.shiroki@gmail.com>
-Segev Finer <segev208@gmail.com>
-Alex Lubbock <code@alexlubbock.com>
-Ayodeji Ige <ayodeji18@outlook.com>
-Matthew Wardrop <matthew.wardrop@airbnb.com>
-Hugo van Kemenade <hugovk@users.noreply.github.com>
-Austin Palmer <ap4000@nyu.edu>
-der-blaue-elefant <github@kklein.de>
-Filip Gokstorp <filip@gokstorp.se>
-Yuki Matsuda <yuki.matsuda.w@gmail.com>
-Aaron Miller <acmiller273@gmail.com>
-Salil Vishnu Kapur <salilvishnukapur@gmail.com>
-Atharva Khare <khareatharva@gmail.com>
-Shubham Maheshwari <rmaheshwari05@gmail.com>
-Pavel Tkachenko <paveltkachenko@email.com>
-Ashish Kumar Gaurav <ashishkg0022@gmail.com>
-Rajeev Singh <rajs2010@gmail.com>
-Keno Goertz <keno@goertz-berlin.com>
-Lucas Gallindo <lgallindo@gmail.com>
-Himanshu <hs80941@gmail.com>
-David Menéndez Hurtado <david.menendez.hurtado@scilifelab.se>
-Amit Manchanda <amitdelhi1995@gmail.com>
-Rohit Jain <rohitjain3241@gmail.com>
-Jonathan A. Gross <jarthurgross@gmail.com>
-Unknown <kunda@scribus.net>
-Sayan Goswami <Sayan98@users.noreply.github.com>
-Subhash Saurabh <subhashsaurabh419@gmail.com>
-Rastislav Rabatin <rastislav.rabatin@gmail.com>
-Vishal <vishalg2235@gmail.com>
-Jeremey Gluck <jeremygluck@yahoo.com>
-Akshat Maheshwari <akshat14714@gmail.com>
-symbolique <symbolique@users.noreply.github.com>
-Saloni Jain <tosalonijain@gmail.com>
-Arighna Chakrabarty <arighna.chakrabarty100@gmail.com>
-Abhigyan Khaund <mail@abhigyan.xyz>
-Jashanpreet Singh <jashansingh.4398@gmail.com>
-Saurabh Agarwal <shourabh.agarwal@gmail.com>
-luzpaz <luzpaz@users.noreply.github.com>
-P. Sai Prasanth <psai.prasanth.min16@itbhu.ac.in>
-Nirmal Sarswat <nirmalsarswat400@gmail.com>
-Cristian Di Pietrantonio <cristiandipietrantonio@gmail.com>
-Ravi charan <ravicharan.vsp@gmail.com>
-Nityananda Gohain <nityanandagohain@gmail.com>
-Cédric Travelletti <cedrictravelletti@gmail.com>
-Nicholas Bollweg <nick.bollweg@gmail.com>
-Himanshu Ladia <hladia199811@gmail.com>
-Adwait Baokar <adwaitbaokar18@gmail.com>
-Mihail Tarigradschi <m.tarigradschi@gmail.com>
-Saketh <alurusaisaketh@gmail.com>
-rushyam <rushyamsonu@gmail.com>
-sfoo <sfoohei@gmail.com>
-Rahil Hastu <rahilhastu@gmail.com>
-Zach Raines <raineszm@gmail.com>
-Sidhant Nagpal <sidhantnagpal97@gmail.com>
-Gagandeep Singh <singh.23@iitj.ac.in>
-Rishav Chakraborty <annonymousxyz@outlook.com>
-Malkhan Singh <malkhansinghrathaur@gmail.com>
-Joaquim Monserrat <qmonserrat@mailoo.org>
-Mayank Singh <mayank.singh081997@gmail.com>
-Rémy Léone <rleone@online.net>
-Maxence Mayrand <35958639+maxencemayrand@users.noreply.github.com>
-Nikoleta Glynatsi <GlynatsiNE@cardiff.ac.uk>
-helo9 <helo9@users.noreply.github.com>
-Ken Wakita <wakita@is.titech.ac.jp>
-Carl Sandrock <carl.sandrock@up.ac.za>
-Fredrik Eriksson <freeriks@student.chalmers.se>
-Ian Swire <oversizedpenguin@gmail.com>
-Bulat <daianovich@mail.ru>
-Ehren Metcalfe <ehren.m@gmail.com>
-Dmitry Savransky <dsavransky@gmail.com>
-Kiyohito Yamazaki <kyamaz@openql.org>
-Caley Finn <caleyreuben@gmail.com>
-Zhi-Qiang Zhou <zzq_890709@hotmail.com>
-Alexander Pozdneev <pozdneev@users.noreply.github.com>
-Wes Turner <50891+westurner@users.noreply.github.com>
-JMSS-Unknown <31131631+JMSS-Unknown@users.noreply.github.com>
-Arshdeep Singh <singh.arshdeep1999@gmail.com>
-cym1 <16437732+cym1@users.noreply.github.com>
-Stewart Wadsworth <stewart.wadsworth@gmail.com>
-Jared Lumpe <mjlumpe@gmail.com>
-Avi Shrivastava <shrivastavaavi123@gmail.com>
-ramvenkat98 <ramvenkat98@gmail.com>
-Bilal Ahmed <b.ahmed0918@gmail.com>
-Dimas Abreu Archanjo Dutra <dimasad@ufmg.br>
-Yatna Verma <yatnavermaa@gmail.com>
-S.Y. Lee <sylee957@gmail.com>
-Miro Hrončok <miro@hroncok.cz>
-Sudarshan Kamath <sudarshan.kamath97@gmail.com>
-Ayushman Koul <ayushmankoul4570@gmail.com>
-Robert Dougherty-Bliss <robert.w.bliss@gmail.com>
-Andrey Grozin <A.G.Grozin@inp.nsk.su>
-Bavish Kulur <bavishkulur@gmail.com>
-Arun Singh <arunsin997@gmail.com>
-sirnicolaf <43586954+sirnicolaf@users.noreply.github.com>
-Zachariah Etienne <zachetie@gmail.com>
-Prayush Dawda <35144226+iamprayush@users.noreply.github.com>
-2torus <boris.ettinger@gmail.com>
-Faisal Riyaz <faisalriyaz011@gmail.com>
-Martin Roelfs <u0114255@kuleuven.be>
-SirJohnFranklin <sirjfu@googlemail.com>
-Anthony Sottile <asottile@umich.edu>
-ViacheslavP <public.viacheslav@gmail.com>
-Safiya03 <safiyanesar@gmail.com>
-Alexander Dunlap <alexander.dunlap@gmail.com>
-Rohit Sharma <31184621+rohitx007@users.noreply.github.com>
-Jonathan Warner <warnerjon12@gmail.com>
-Mohit Balwani <mohitbalwani.ict17@gmail.com>
-Marduk Bolaños <mardukbp@mac.com>
-amsuhane <ayushsuhane99@iitkgp.ac.in>
-Matthias Geier <Matthias.Geier@gmail.com>
-klaasvanaarsen <44929042+klaasvanaarsen@users.noreply.github.com>
-Shubham Kumar Jha <skjha832@gmail.com>
-rationa-kunal <kunalgk1999@gmail.com>
-Animesh Sinha <animeshsinha1309@gmail.com>
-Gaurang Tandon <1gaurangtandon@gmail.com>
-Matthew Craven <clyring@users.noreply.github.com>
-Daniel Ingram <ingramds@appstate.edu>
-Jogi Miglani <jmig5776@gmail.com>
-Takumasa Nakamura <n.takumasa@gmail.com>
-Ritu Raj Singh <RituRajSingh878@gmail.com>
-Rajiv Ranjan Singh <rajivperfect007@gmail.com>
-Vera Lozhkina <veralozhkina@gmail.com>
-adhoc-king <46354827+adhoc-king@users.noreply.github.com>
-Mikel Rouco <mikel.mrm@gmail.com>
-Oscar Gustafsson <oscar.gustafsson@gmail.com>
-damianos <damianos@semmle.com>
-Supreet Agrawal <supreet11agrawal@gmail.com>
-shiksha11 <shiksharawat01@gmail.com>
-Martin Ueding <dev@martin-ueding.de>
-sharma-kunal <kunalsharma6914@gmail.com>
-Divyanshu Thakur <divyanshu@iiitmanipur.ac.in>
-Susumu Ishizuka <susumu.ishizuka@kii.com>
-Samnan Rahee <namanush.rsr.16@gmail.com>
-Fredrik Andersson <fredrik.andersson@fcc.chalmers.se>
-Bhavya Srivastava <bhavya17037@iiitd.ac.in>
-Alpesh Jamgade <alpeshjamgade21@gmail.com>
-Shubham Abhang <shubhamabhang77@gmail.com>
-Vishesh Mangla <manglavishesh64@gmail.com>
-Nicko van Someren <nicko@nicko.org>
-dandiez <47832466+dandiez@users.noreply.github.com>
-Frédéric Chapoton <fchapoton2@gmail.com>
-jhanwar <f2015463@pilani.bits-pilani.ac.in>
-Noumbissi valere Gille Geovan <noumbissivalere@gmail.com>
-Salmista-94 <alejandrogroso@hotmail.com>
-Shivani Kohli <shivanikohli.09@gmail.com>
-Parker Berry <parkereberry@gmail.com>
-Pragyan Mehrotra <pragyan18168@iiitd.ac.in>
-Nabanita Dash <dashnabanita@gmail.com>
-Gaetano Guerriero <x.guerriero@tin.it>
-Ankit Raj Pandey <pandeyan@grinnell.edu>
-Ritesh Kumar <ritesh99rakesh@gmail.com>
-kangzhiq <709563092@qq.com>
-Jun Lin <junlin0604@gmail.com>
-Petr Kungurtsev <corwinat@gmail.com>
-Anway De <anway1756@gmail.com>
-znxftw <vishnu2101@gmail.com>
-Denis Ivanenko <ivanenko@ucu.edu.ua>
-Orestis Vaggelis <orestisvaggelis@mail.com>
-Nikhil Maan <nikhilmaan22@gmail.com>
-Abhinav Anand <abhinav.anand2807@gmail.com>
-Qingsha Shi <googol.sqs@gmail.com>
-Juan Barbosa <js.barbosa10@uniandes.edu.co>
-Prionti Nasir <pdn3628@rit.edu>
-Bharat Raghunathan <bharatraghunthan9767@gmail.com>
-arooshiverma <av22@iitbbs.ac.in>
-Christoph Gohle <ctg@mpq.mpg.de>
-Charalampos Tsiagkalis <ctsiagkalis@uth.gr>
-Daniel Sears <highpost@users.noreply.github.com>
-Megan Ly <megan.ly@learnosity.com>
-Sean P. Cornelius <spcornelius@gmail.com>
-Erik R. Gomez <gomez@kth.se>
-Riccardo Magliocchetti <riccardo.magliocchetti@gmail.com>
-Henry Metlov <genrih.metlov@gmail.com>
-pekochun <hamburg_hamburger2000@yahoo.co.jp>
-Bendik Samseth <b.samseth@gmail.com>
-Vighnesh Shenoy <vighneshq@gmail.com>
-Versus Void <versusvoid@gmail.com>
-Denys Rybalka <rybalka.denis@gmail.com>
-Mark Dickinson <dickinsm@gmail.com>
-Rimi <rimibis@umich.edu>
-rimibis <33387803+rimibis@users.noreply.github.com>
-Steven Lee <stevenlee123@protonmail.com>
-Gilles Schintgen <gschintgen@hambier.lu>
-Abhi58 <abhijithbharadwaj58@gmail.com>
-Tomasz Pytel <tompytel@gmail.com>
-Aadit Kamat <aadit.k12@gmail.com>
-Samesh <samesh.lakhotia@gmail.com>
-Velibor Zeli <velibor@mech.kth.se>
-Gabriel Bernardino <gabriel.bernardino@upf.edu>
-Joseph Redfern <joseph@redfern.me>
-Evelyn King <evelyn.cameron.king@gmail.com>
-Miguel Marco <mmarco@unizar.es>
-David Hagen <david@drhagen.com>
-Hannah Kari <hannah.kari@marquette.edu>
-Soniya Nayak <soniyanayak51@gmail.com>
-Harsh Agarwal <hagarwal9200@gmail.com>
-Enric Florit <efz1005@gmail.com>
-Yogesh Mishra <ymishra013@gmail.com>
-Denis Rykov <rykovd@gmail.com>
-Ivan Tkachenko <me@ratijas.tk>
-Kenneth Emeka Odoh <kenneth.odoh@gmail.com>
-Stephan Seitz <stephan.seitz@fau.de>
-Yeshwanth N <yeshsurya@gmail.com>
-Oscar Gerardo Lazo Arjona <oscar.lazoarjona@physics.ox.ac.uk>
-Srinivasa Arun Yeragudipati <ysarun1999@gmail.com>
-Kirtan Mali <kirtanmali555@gmail.com>
-TitanSnow <sweeto@live.cn>
-Pengning Chao <8857165+PengningChao@users.noreply.github.com>
-Louis Abraham <louis.abraham@yahoo.fr>
-Morten Olsen Lysgaard <morten@lysgaard.no>
-Akash Nagaraj (akasnaga) <akasnaga@cisco.com>
-Akash Nagaraj <grassknoted@gmail.com>
-Lauren Glattly <laurenglattly@gmail.com>
-Hou-Rui <houruinus@gmail.com>
-George Korepanov <gkorepanov.gk@gmail.com>
-dranknight09 <cbhaavan@gmail.com>
-aditisingh2362 <aditisingh2362@gmail.com>
-Gina <Dr-G@users.noreply.github.com>
-gregmedlock <gmedlo@gmail.com>
-Georgios Giapitzakis Tzintanos <giorgosgiapis@mail.com>
-Eric Wieser <wieser.eric@gmail.com>
-Bradley Dowling <34559056+btdow@users.noreply.github.com>
-Maria Marginean <33810762+mmargin@users.noreply.github.com>
-Akash Agrawall <akash.wanted@gmail.com>
-jgulian <josephdgulian@gmail.com>
-Sourav Goyal <souravgl0@gmail.com>
-Zlatan Vasović <zlatanvasovic@gmail.com>
-Alex Meiburg <timeroot.alex@gmail.com>
-Smit Lunagariya <smitlunagariya.mat18@itbhu.ac.in>
-Naman Gera <namangera15@gmail.com>
-Julien Palard <julien@palard.fr>
-Dhruv Mendiratta <dhruvmendiratta6@gmail.com>
-erdOne <36414270+erdOne@users.noreply.github.com>
-risubaba <risubhjain1010@gmail.com>
-abhinav28071999 <41710346+abhinav28071999@users.noreply.github.com>
-Jisoo Song <jeesoo9595@snu.ac.kr>
-Jaime R <38530589+Jaime02@users.noreply.github.com>
-Vikrant Malik <vikrantmalik051@gmail.com>
-Hardik Saini <43683678+Guardianofgotham@users.noreply.github.com>
-Abhishek <uchiha@pop-os.localdomain>
-Johannes Hartung <joha2@gmx.net>
-Milan Jolly <milan.cs16@iitp.ac.in>
-faizan2700 <syedfaizan824@gmail.com>
-mohit <39158356+mohitacecode@users.noreply.github.com>
-Mohit Gupta <mohitgupta@gmail.com>
-Psycho-Pirate <prakharsaxena.civ18@iitbhu.ac.in>
-Chanakya-Ekbote <ca10@iitbbs.ac.in>
-Rashmi Shehana <rashmi.watagedara@syscolabs.com>
-Jonty16117 <jonty@DESKTOP-J1O6ANP.localdomain>
-Anubhav Gupta <anubhav.gupta.cse19@itbhu.ac.in>
-Michal Grňo <m93a.cz@gmail.com>
-vezeli <37907135+vezeli@users.noreply.github.com>
-Tim Gates <tim.gates@iress.com>
-Sandeep Murthy <smurthy@protonmail.ch>
-Neil <mistersheik@gmail.com>
-V1krant <46847915+V1krant@users.noreply.github.com>
-alejandro <amartinhernan@gmail.com>
-Riyan Dhiman <Riyandhiman14@gmail.com>
-sbt4104 <sthorat661@gmail.com>
-Seth Troisi <sethtroisi@google.com>
-Bhaskar Gupta <guptabhanu1999@gmail.com>
-Smit Gajjar <smitgajjar.gs@gmail.com>
-rbl <rlee@grove.co>
-Ilya Pchelintsev <ilya.pchelintsev@outlook.com>
-Omar Wagih <o.wagih.ow@gmail.com>
-prshnt19 <prashant.rawat216@gmail.com>
-Johan Guzman <jguzm022@ucr.edu>
-Vasileios Kalos <kalosbasileios@gmail.com>
-BasileiosKal <61801875+BasileiosKal@users.noreply.github.com>
-Shubham Thorat <37049710+sbt4104@users.noreply.github.com>
-Arpan Chattopadhyay <f20180319@pilani.bits-pilani.ac.in>
-Ashutosh Hathidara <ashutoshhathidara98@gmail.com>
-Moses Paul R <iammosespaulr@gmail.com>
-Saanidhya vats <saanidhyavats@gmail.com>
-tnzl <you@example.com>
-Vatsal Srivastava <alstav.trivas.sava@gmail.com>
-Jean-Luc Herren <jlh@gmx.ch>
-Dhruv Kothari <dhruvkothari22@gmail.com>
-seadavis <45022599+seadavis@users.noreply.github.com>
-kamimura <kamimura@live.jp>
-slacker404 <pchantza@gmail.com>
-Jaime Resano <gemailpersonal02@gmail.com>
-Ebrahim Byagowi <ebrahim@gnu.org>
-wuyudi <wuyudi119@163.com>
-Akira Kyle <ak@akirakyle.com>
-Calvin Jay Ross <calvinjayross@gmail.com>
-Martin Thoma <info@martin-thoma.de>
-Thomas A Caswell <tcaswell@gmail.com>
-Lagaras Stelios <stel.lag@hotmail.com>
-Jerry James <loganjerry@gmail.com>
-Jan Kruse <janckruse@t-online.de>
-Nathan Taylor <pecan.pine@gmail.com>
-Vaishnav Damani <vaishnavdamani3496@gmail.com>
-Mohit Shah <mohitshah3111999@gmail.com>
-Mathias Louboutin <mathias.louboutin@gmail.com>
-Marijan Smetko <marijansmetko123@gmail.com>
-Dave Witte Morris <Dave.Morris@uleth.ca>
-soumi7 <soumibardhan10@gmail.com>
-Zhongshi <zj495@nyu.edu>
-Wes Galbraith <galbwe92@gmail.com>
-KaustubhDamania <kaustubh.damania@gmail.com>
-w495 <w495@yandex-team.ru>
-Akhil Rajput <akh1lrjput@gmail.com>
-Markus Mohrhard <markus.mohrhard@googlemail.com>
-Benjamin Wolba <mail@benjaminwolba.com>
-彭于斌 <1931127624@qq.com>
-Rudr Tiwari <rudrtiwari@gmail.com>
-Aaryan Dewan <aaryandewan@yahoo.com>
-Benedikt Placke <benedikt.placke@outlook.com>
-Sneha Goddu <s.goddu@wustl.edu>
-goddus <39923708+goddus@users.noreply.github.com>
-Shivang Dubey <shivangdubey8@gmail.com>
-Michael Greminger <michael.greminger@gmail.com>
-Peter Cock <p.j.a.cock@googlemail.com>
-Willem Melching <willem.melching@gmail.com>
-Elias Basler <e.e.basler@protonmail.com>
-Brandon David <brandon.david@zoho.com>
-Abhay_Dhiman <abhaysdhimans@gmail.com>
-Tasha Kim <jae_young_kim@brown.edu>
-Ayush Malik <ayushmalik779@gmail.com>
-Devesh Sawant <devesh47cool@gmail.com>
-Wolfgang Stöcher <wolfgang@stoecher.com>
-Sudeep Sidhu <sudeepmanilsidhu@gmail.com>
-foice <foice.news@gmail.com>
-Ben Payne <ben.is.located@gmail.com>
-Muskan Kumar <31043527+muskanvk@users.noreply.github.com>
-noam simcha finkelstein <noam.finkelstein@protonmail.com>
-Garrett Folbe <gmfolbe@yahoo.com>
-Islam Mansour <is3mansour@gmail.com>
-Sayandip Halder <sayandiph4@gmail.com>
-Shubham Agrawal <shubham.ag6845@gmail.com>
-numbermaniac <5206120+numbermaniac@users.noreply.github.com>
-Sakirul Alam <binarysakir@gmail.com>
-Mohammed Bilal <r.mohammedbilal@gmail.com>
-Chris du Plessis <christopherjonduplessis@gmail.com>
-Coder-RG <rgoel1999@gmail.com>
-Ansh Mishra <anshmishra471@gmail.com>
-Alex Malins <github@alexmalins.com>
-Lorenzo Contento <lorenzo.contento@gmail.com>
-Naveen Sai <naveensaisreenivas@gmail.com>
-Shital Mule <shitalmule04@gmail.com>
-Amanda Dsouza <meezamanda@yahoo.com>
-Nijso Beishuizen <nijso@koolmees.numerically-related.com>
-Harry Zheng <harry@harryzheng.com>
-Felix Yan <felixonmars@archlinux.org>
-Constantin Mateescu <costica1234@me.com>
-Eva Tiwari <eva.tiwari@gmail.com>
-Aditya Kumar Sinha <adityakumar113141@gmail.com>
-Soumi Bardhan <51290447+Soumi7@users.noreply.github.com>
-Kaustubh Chaudhari <ckaustubhm06@gmail.com>
-Kristian Brünn <hello@kristianbrunn.com>
-Neel Gorasiya <mgorasiya1974@gmail.com>
-Akshat Sood <68052998+akshatsood2249@users.noreply.github.com>
-Jose M. Gomez <chemoki@gmail.com>
-Stefan Petrea <stefan@garage-coding.com>
-Praveen Sahu <povinsahu@gmail.com>
-Mark Bell <mark00bell@googlemail.com>
-AlexCQY <alex_chua@u.nus.edu>
-Fabian Froehlich <fabian@schaluck.com>
-Nikhil Gopalam <gopalamn@umich.edu>
-Kartik Sethi <kartiks31416@gmail.com>
-Muhammed Abdul Quadir Owais <quadirowais200@gmail.com>
-Harshit Yadav <harshityadav2k@gmail.com>
-Sidharth Mundhra <sidharthmundhra16@gmail.com>
-Suryam Arnav Kalra <suryamkalra35@gmail.com>
-Prince Gupta <codemastercpp@gmail.com>
-Kunal Singh <ksingh19136@gmail.com>
-Mayank Raj <mayank_1901cs35@iitp.ac.in>
-Achal Jain <2achaljain@gmail.com>
-Mario Maio <mario.maio@aruba.it>
-Aaron Stiff <69512633+AaronStiff@users.noreply.github.com>
-Wyatt Peak <wyattpeak@gmail.com>
-Bhaskar Joshi <bhaskar.joshi@research.iiit.ac.in>
-Aditya Jindal <jaditya8889@gmail.com>
-Vaibhav Bhat <vaibhav.bhat2097@gmail.com>
-Priyansh Rathi <techiepriyansh@gmail.com>
-Saket Kumar Singh <saketkumar1202@gmail.com>
-Yukai Chou <muzimuzhi@gmail.com>
-Qijia Liu <liumeo@pku.edu.cn>
-Paul Mandel <paulmandel@google.com>
-Nisarg Chaudhari <54911392+Nisarg-Chaudhari@users.noreply.github.com>
-Dominik Stańczak <stanczakdominik@gmail.com>
-Rodrigo Luger <rodluger@gmail.com>
-Marco Antônio Habitzreuter <mahabitzreuter@gmail.com>
-Ayush Bisht <bisht.ayush2001@gmail.com>
-Akshansh Bhatt <akshansh@tuta.io>
-Brandon T. Willard <brandonwillard@users.noreply.github.com>
-Thomas Aarholt <thomasaarholt@gmail.com>
-Hiren Chalodiya <hirenchalodiya99@gmail.com>
-Roland Dixon <rols121@gmail.com>
-dimasvq <dimas.vq.2020@bristol.ac.uk>
-Sagar231 <sagarfeb298@gmail.com>
-Michael Chu <michael02chu@gmail.com>
-Abby Ng <abigailjng@gmail.com>
-Angad Sandhu <55819847+angadsinghsandhu@users.noreply.github.com>
-Alexander Cockburn <alexander_cockburn12@hotmail.com>
-Yaser AlOsh <yaseralosh@outlook.com>
-Davide Sandonà <sandona.davide@gmail.com>
-Jonathan Gutow <gutow@uwosh.edu>
-Nihir Agarwal <f20180701@pilani.bits-pilani.ac.in>
-Lee Johnston <lee.johnston.100@gmail.com>
-Zach Carmichael <20629897+craymichael@users.noreply.github.com>
-Vijairam Ganesh Moorthy <vijairamg@gmail.com>
-Hanspeter Schmid <hanspeter.schmid@fhnw.ch>
-Ben Oostendorp <oostben@umich.edu>
-Nikita <nikita.student.cse19@itbhu.ac.in>
-Aman <amanmourya295@gmail.com>
-Shashank KS <shashankks0987@gmail.com>
-Aman Sharma <amansharma110603@gmail.com>
-Anup Parikh <parikhanupk@gmail.com>
-Lucy Mountain <lucymountain1@icloud.com>
-Miguel Torres Costa <miguelptcosta1995@gmail.com>
-Rikard Nordgren <rikard.nordgren@farmaci.uu.se>
-Arun sanganal <74652697+ArunSanganal@users.noreply.github.com>
-Kamlesh Joshi <72374645+kamleshjoshi8102@users.noreply.github.com>
-Joseph Rance <56409230+Joseph-Rance@users.noreply.github.com>
-Huangduirong <huangduirong@huawei.com>
-Nils Schulte <47043622+Schnilz@users.noreply.github.com>
-Matt Bogosian <matt@bogosian.net>
-Elisha Hollander <just4now666666@gmail.com>
-Aditya Ravuri <infprobscix@gmail.com>
-Mamidi Ratna Praneeth <praneethratna@gmail.com>
-Jeffrey Ryan <jeffaryan7@gmail.com>
-Jonathan Daniel <36337649+jond01@users.noreply.github.com>
-Robin Richard <raisin@ecomail.fr>
-Gautam Menghani <gum3ng@protonmail.com>
-Remco de Boer <29308176+redeboer@users.noreply.github.com>
-Sebastian East <sebastianeast@ymail.com>
-Evani Balasubramanyam <balasubramanyam.evani@gmail.com>
-Rahil Parikh <r.parikh@somaiya.edu>
-Jason Ross <jasonross1024@gmail.com>
-Joannah Nanjekye <joannah.nanjekye@ibm.com>
-Ayush Kumar <ayushk7102@gmail.com>
-Kshitij <kshitijparwani.mat18@itbhu.ac.in>
-Daniel Hyams <dhyams@gmail.com>
-alijosephine <alijosephine@gmail.com>
-Matthias Köppe <mkoeppe@math.ucdavis.edu>
-mohajain <mohajain99@gmail.com>
-Anibal M. Medina-Mardones <ammedmar@gmail.com>
-Travis Ens <ens.travis@gmail.com>
-Evgenia Karunus <lakesare@gmail.com>
-Risiraj Dey <risirajdey@gmail.com>
-lastcodestanding <rohang71604@gmail.com>
-Andrey Lekar <andrey_lekar@adoriasoft.com>
-Abbas Mohammed <42001049+iam-abbas@users.noreply.github.com>
-Anutosh Bhat <andersonbhat491@gmail.com>
-Steve Kieffer <sk@skieffer.info>
-Paul Spiering <paul@spiering.org>
-Pieter Gijsbers <p.gijsbers@tue.nl>
-Wang Ran (汪然) <wangr@smail.nju.edu.cn>
-naelsondouglas <naelson17@gmail.com>
-Aman Thakur <thakuraman22july@gmail.com>
-S. Hanko <suzy.hanko@gmail.com>
-Dennis Sweeney <sweeney.427@osu.edu>
-Gurpartap Singh <dhaliwal.gurpartap@gmail.com>
-Hampus Malmberg <hampus.malmberg88@gmail.com>
-scimax <max.kellermeier@hotmail.de>
-Nikhil Date <nikhil.s.date@gmail.com>
-Kuldeep Borkar Jr <kuldeepborkarjr765@gmail.com>
-AkuBrain <76952313+Franck2111@users.noreply.github.com>
-Leo Battle <leowbattle@gmail.com>
-Advait Pote <apote2050@gmail.com>
-Anurag Bhat <bhat.1@iitj.ac.in>
-Jeremy Monat <jemonat@calalum.org>
-Diane Tchuindjo <dtchuindjo@gmail.com>
-Tom Fryers <61272761+TomFryers@users.noreply.github.com>
-Zouhair <zouhair.mahboubi@gmail.com>
-zzj <29055749+zjzh@users.noreply.github.com>
-shubhayu09 <guptashubhayu601@gmail.com>
-Siddhant Jain <siddhantashoknagar@gmail.com>
-Tirthankar Mazumder <63574588+wermos@users.noreply.github.com>
-Sumit Kumar <mr.sumitkrr@gmail.com>
-Shivam Sagar <technoshivam12@gmail.com>
-Gaurav Jain <gjain369@gmail.com>
-Andrii Oriekhov <andriyorehov@gmail.com>
-Luis Talavera <luisfertalavera15@gmail.com>
-Arie Bovenberg <a.c.bovenberg@gmail.com>
-Carson McManus <carson.mcmanus1@gmail.com>
-Jack Schmidt <1107865+jackschmidt@users.noreply.github.com>
-Riley Britten <nrb1324@hotmail.com>
-Georges Khaznadar <georgesk@debian.org>
-Donald Wilson <donwilson1029@gmail.com>
-Timo Stienstra <timostienstra00@gmail.com>
-dispasha <dispasha@users.noreply.github.com>
-Saksham Alok <sakshamalok13@gmail.com>
-Varenyam Bhardwaj <varenyambhardwaj123@gmail.com>
-oittaa <8972248+oittaa@users.noreply.github.com>
-Omkaar <79257339+Pysics@users.noreply.github.com>
-Islem BOUZENIA <fi_bouzenia@esi.dz>
-extraymond <extraymond@gmail.com>
-Alexander Behrens <alex.git@gmx.net>
-user202729 <25191436+user202729@users.noreply.github.com>
-Pieter Eendebak <pieter.eendebak@gmail.com>
-Zaz Brown <zazbrown@zazbrown.com>
-ritikBhandari <ritikbhandari68@gmail.com>
-viocha <66580331+viocha@users.noreply.github.com>
-Arthur Ryman <arthur.ryman@gmail.com>
-Xiang Wu <hsiangwu@fb.com>
-tttc3 <T.Coxon2@lboro.ac.uk>
-Seth Poulsen <poulsenseth@yahoo.com>
-cocolato <haiizhu@outlook.com>
-Anton Golovanov <agolovanov256@gmail.com>
-Gareth Ma <grhkm21@gmail.com>
-Clément M.T. Robert <cr52@protonmail.com>
-Glenn Horton-Smith <glenn.hortonsmith@gmail.com>
-Karan <grgkaran03@gmail.com>
-Stefan Behnle <84378403+behnle@users.noreply.github.com>
-Shreyash Mishra <72146041+Shreyash-cyber@users.noreply.github.com>
-Arthur Milchior <arthur@milchior.fr>
-NotWearingPants <26556598+NotWearingPants@users.noreply.github.com>
-Ishan Pandhare <ishan9096137017@gmail.com>
-Carlos García Montoro <TrilceAC@gmail.com>
-Parcly Taxel <reddeloostw@gmail.com>
-Saicharan <saicharanhahaha@gmail.com>
-Kunal Sheth <kunal@kunalsheth.info>
-Biswadeep Purkayastha <98874428+metabiswadeep@users.noreply.github.com>
-Jyn Spring 琴春 <me@vx.st>
-Phil LeMaitre <phil_lemaitre@live.ca>
-Chris Kerr <chris.kerr@mykolab.ch>
-José Senart <jose.senart@gmail.com>
-Uwe L. Korn <uwelk@xhochy.com>
-ForeverHaibara <69423537+ForeverHaibara@users.noreply.github.com>
-Yves Tumushimire <yvestumushimire@gmail.com>
-wookie184 <wookie1840@gmail.com>
-Costor <pcs2009@web.de>
-Klaus Rettinghaus <klaus.rettinghaus@enote.com>
-Sam Brockie <sambrockie@icloud.com>
-Abhishek Patidar <1e9abhi1e10@gmail.com>
-Eric Demer <demer@mailbox.org>
-Pontus von Brömssen <pontus.vonbromssen+github@gmail.com>
-Victor Immanuel <chrollolucilfer1402@gmail.com>
-Evandro Bernardes <evbernardes@gmail.com>
-Michele Ceccacci <michelececcacci1@gmail.com>
-Ayush Aryan <ayush.aryan71@gmail.com>
-Kishore Gopalakrishnan <kishore96@gmail.com>
-Jan-Philipp Hoffmann <sonntagsgesicht@icloud.com>
-Daiki Takahashi <haru.td@gmail.com>
-Sayan Mitra <ee18b156@smail.iitm.ac.in>
-Aman Kumar Shukla <theprofessionalaman@gmail.com>
-Zoufiné Lauer-Baré <raszoufine@gmail.com>
-Charles Harris <erdos4d@gmail.com>
-Tejaswini Sanapathi <sastejaswini2002@gmail.com>
-Devansh <be19b002@smail.iitm.ac.in>
-Aaron Gokaslan <aaronGokaslan@gmail.com>
-Daan Koning (he/him) <daanolivierkoning@gmail.com>
-Steven Burns <royalstream@hotmail.com>
-Jay Patankar <patankarjays@gmail.com>
-Vivek Soni <sonisheela1977@gmail.com>
-Le Cong Minh Hieu <hieu.lecongminh@gmail.com>
-Sam Ritchie <sam@mentat.org>
-Maciej Skórski <maciej.skorski@gmail.com>
-Tilo Reneau-Cardoso <tiloreneau@gmail.com>
-Laurence Warne <laurencewarne@gmail.com>
-Lukas Molleman <Lukas.Molleman@gmail.com>
-Konstantinos Riganas <kostasriganas24@gmail.com>
-Grace Su <grace.duansu@gmail.com>
-Pedro Rosa <pedro_sxbr@usp.br>
-Abhinav Cillanki <abhinavcillanki@kgpian.iitkgp.ac.in>
-Baiyuan Qiu <1061688677@qq.com>
-Liwei Cai <cai.lw123@gmail.com>
-Daniel Weindl <daniel.weindl@helmholtz-muenchen.de>
-Isidora Araya <iarayaday@gmail.com>
-Seb Tiburzio <sebtiburzio@gmail.com>
-Victory Omole <vtomole2@gmail.com>
-Abhishek Chaudhary <ac5003@columbia.edu>
-Alexander Zhura <nice.zhura@list.ru>
-Shuai Zhou <shuaivzhou@berkeley.edu>
-Martin Manns <mmanns@gmx.net>
-John Möller <john.moller@outlook.com>
-zzc <1378113190@qq.com>
-Pablo Galindo Salgado <pablogsal@gmail.com>
-Johannes Kasimir <johannes.kasimir@math.lu.se>
-Theodore Dias <theodore.dias@hotmail.co.uk>
-Kaustubh <90597818+kaustubh-765@users.noreply.github.com>
-Idan Pazi <idan.kp@gmail.com>
-Bobby Palmer <bobbyp@umich.edu>
-Saikat Das <saikatdchhe@gmail.com>
-Suman mondal <smondal.qwerty@gmail.com>
-Taylan Sahin <info@taylansahin.net>
-Fabio Luporini <fabio@devitocodes.com>
-Oriel Malihi <orielmalihi1@gmail.com>
-Geetika Vadali <geetika.vadali4@gmail.com>
-Matthias Rettl <matthias.rettl@stud.unileoben.ac.at>
-Mikhail Remnev <maremnev@gmail.com>
-philwillnyc <56197213+philwillnyc@users.noreply.github.com>
-Raphael Lehner <raphael.lehner@gmail.com>
-Harry Mountain <harrymountain1@icloud.com>
-Bhavik Sachdev <b.sachdev1904@gmail.com>
-袁野 (Yuan Ye) <yuanyelele@tutanota.com>
-fazledyn-or <ataf@openrefactory.com>
-mohammedouahman <simofun85@gmail.com>
-K. Kraus <laqueray@googlemail.com>
-Zac Hatfield-Dodds <zac.hatfield.dodds@gmail.com>
-platypus <platypus.computerchip@gmail.com>
-codecruisader <nnisarg55@gmail.com>
-James Whitehead <whiteheadj@gmail.com>
-atharvParlikar <atharvparlikar@gmail.com>
-Ivan Petukhov <satels@gmail.com>
-Augusto Borges <borges.augustoar@gmail.com>
-Han Wei Ang <ang.h.w@u.nus.edu>
-Congxu Yang <u7189828@anu.edu.au>
-Saicharan <62512681+saicharan2804@users.noreply.github.com>
-Arnab Nandi <arnabnandi2002@gmail.com>
-Harrison Oates <48871176+HarrisonOates@users.noreply.github.com>
-Corey Cerovsek <corey@cerovsek.com>
-Harsh Kasat <hkasat@waymore.io>
-omahs <73983677+omahs@users.noreply.github.com>
-Pascal Gitz <pascal.gitz@hotmail.ch>
-Ravindu-Hirimuthugoda <ravindu.18@cse.mrt.ac.lk>
-Sophia Pustova <tripplezzed@gmail.com>
-George Pittock <gpittock4@gmail.com>
-Warren Jacinto <warrenjacinto@gmail.com>
-Sachin Singh <sachinishu02@gmail.com>
-Zedmat <104870914+harshkasat@users.noreply.github.com>
-Soumendra Ganguly <soumendraganguly@gmail.com>
-Samith Karunathilake <55777141+samithkavishke@users.noreply.github.com>
-Viraj Vekaria <virajv5593@gmail.com>
-Shishir Kushwaha <kushwahashishir1112@gmail.com>
-Ankit Kumar Singh <ankitdiswar10@gmail.com>
-Abhishek Kumar <abhishek.nitdelhi@gmail.com>
-Mohak Malviya <mohakmalviya2000@gmail.com>
-Matthias Liesenfeld <116307294+maliesen@users.noreply.github.com>
-dodo <palumbododo@gmail.com>
-Mohamed Rezk <mohrizq895@gmail.com>
-Tommaso Vaccari <05-gesto-follemente@icloud.com>
-Alexis Schotte <alexis.schotte@gmail.com>
-Lauren Yim <31467609+cherryblossom000@users.noreply.github.com>
-Prey Patel <patel.prey@iitgn.ac.in>
-Riccardo Di Girolamo <riccardodigirolamo01@gmail.com>
-Abhishek kumar <kumar325571@gmail.com>
-Sam Lubelsky <sammy56lt@gmail.com>
-Henrique Soares <henrique.c.soares@tecnico.ulisboa.pt>
-Vladimir Sereda <voffch@gmail.com>
-Hwayeon Kang <hwayeonniii@gmail.com>
-Raj Sapale <raj4sapale4@gmail.com>
-Gerald Teschl <gerald.teschl@univie.ac.at>
-Richard Samuel <98638849+samuelard7@users.noreply.github.com>
-HeeJae Chang <hechang@microsoft.com>
-Nick Harder <nharder@umich.edu>
-Ethan DeGuire <ethandeguire@gmail.com>
-Lorenz Winkler <lorenz.winkler@tuwien.ac.at>
-Richard Rodenbusch <rrodenbusch@gmail.com>
-Zhenxu Zhu <xzdlj@outlook.com>
-Mark van Gelder <m.j.vangelder@student.tudelft.nl>
-Mark van Gelder <mvgmvgmvg@live.com>
-Ishan Pandhare <91841626+Ishanned@users.noreply.github.com>
-James A. Preiss <jamesalanpreiss@gmail.com>
-Emile Fourcini <emile.fourcin1@gmail.com>
-Alberto Jiménez Ruiz <Alberto.Jimenez@uclm.es>
-João Bravo <joaocgbravo@tecnico.ulisboa.pt>
-Dean Price <dean1357price1357@gmail.com>
-Edward Z. Yang <ezyang@mit.edu>
-James Titus <titusjames299@gmail.com>
-Zhuoyuan Li <zy.li@stu.pku.edu.cn>
-Hugo Kerstens <hugo@kerstens.me>
-Jan Jancar <johny@neuromancer.sk>
-Andrew Mosson <amosson@yahoo.com>
-Marek Madejski <marekmadejski@yandex.com>
-Gonzalo Tornaría <tornaria@cmat.edu.uy>
-Peter Stahlecker <peter.stahlecker@gmail.com>
-Jean-François B <2589111+jfbu@users.noreply.github.com>
-Zexuan Zhou (Bruce) <zzx498636727@gmail.com>
-George Frolov <gosha@fro.lv>
-Corbet Elkins <corbet286@gmail.com>
-Håkon Kvernmoen <haakon.kvernmoen@gmail.com>
-Muhammad Maaz <mmaaz6004@gmail.com>
-Shishir Kushwaha <138311586+shishir-11@users.noreply.github.com>
-Matt Wang <mattwang44@gmail.com>
-bharatAmeria <21001019007@jcboseust.ac.in>
-Amir Ebrahimi <github@aebrahimi.com>
-Steven Esquea <steven.esquea@irreverente.net>
-Rishabh Kamboj <111004091+VectorNd@users.noreply.github.com>
-Aasim Ali <aasim250205@gmail.com>
-Ivan A. Melnikov <iv@altlinux.org>
-Borek Saheli <boreksaheli@gmail.com>
-Guido Roncarolo <guido.roncarolo@gmail.com>
-Quek Zi Yao <ziyaoqzy2001@gmail.com>
-Roelof Rietbroek <r.rietbroek@utwente.nl>
-MostafaGalal1 <mostafag649.mg@gmail.com>
-Au Huishan <huishan_au@outlook.com>
-Kris Katterjohn <katterjohn@gmail.com>
-Shiyao Guo <mivikq@gmail.com>
-Rushabh Mehta <mehtarushabh2005@gmail.com>
-Temiloluwa Yusuf ytemiloluwa@gmail.com ytemiloluwa <ytemiloluwa@gmail.com>
-Davi Laerte <davilae011@gmail.com>
-Agriya Khetarpal <74401230+agriyakhetarpal@users.noreply.github.com>
-Harshit Gupta <harshithigh2001@gmail.com>
-Praveen Perumal <ppraveen98841@gmail.com>
-Kevin McWhirter <klmcw@yahoo.com>
-Prayag V <v.prayag2005@gmail.com>
-Lucas Kletzander <lucas.kletzander@gmail.com>
-Pratyksh Gupta <pratykshgupta9999@gmail.com>
-Leonardo Mangani <leomangani4@gmail.com>
-Karan Anand <anandkarancompsci@gmail.com>
-Gagan Mishra <simonsimple305@gmail.com>
-Krishnav Bajoria <bajoriakrishnav@gmail.com>
-Matt Ord <matthew.ord1@gmail.com>
-Jatin Bhardwaj <bhardwajjatin093@gmail.com>
-Prashant Tandon <tandonprashant101@gmail.com>
-Paramjit Singh <paramjit1071@gmail.com>
-João Rodrigues <abcjoao@hotmail.com>
-Alejandro García Prada <114813960+AlexGarciaPrada@users.noreply.github.com>
-Matthew Treinish <mtreinish@kortar.org>
-Clayton Rabideau <claytonrabideau@gmail.com>
-Victoria Koval <bictoriakoval16@gmail.com>
-Voaides Negustor Robert <134785947+voaidesr@users.noreply.github.com>
-Ovsk Mendov <bbb23exposed@gmail.com>
-David Brooks <dave@bcs.co.nz>
-Nicholas Laustrup <124007393+nicklaustrup@users.noreply.github.com>
-Harikrishna Srinivasan <harikrishnasri3@gmail.com>
-Mathis Cros <mathis.cros@telecom-paris.fr>
-Arnav Mummineni <45217840+RCoder01@users.noreply.github.com>
-Thangaraju Sibiraj <85477603+t-sibiraj@users.noreply.github.com>
-KJaybhaye <krushnajaybhaye01@gmail.com>
-```
-
-</details>
+Licence: Apache-2.0
+Project: https://github.com/bernhard-42/threejs-materials
 
 <details><summary>LICENSE</summary>
 
 ```
-Copyright (c) 2006-2023 SymPy Development Team
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
 
-All rights reserved.
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+   1. Definitions.
 
-  a. Redistributions of source code must retain the above copyright notice,
-     this list of conditions and the following disclaimer.
-  b. Redistributions in binary form must reproduce the above copyright
-     notice, this list of conditions and the following disclaimer in the
-     documentation and/or other materials provided with the distribution.
-  c. Neither the name of SymPy nor the names of its contributors
-     may be used to endorse or promote products derived from this software
-     without specific prior written permission.
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
 
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
-ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
-LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
-OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
-DAMAGE.
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
 
---------------------------------------------------------------------------------
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
 
-Patches that were taken from the Diofant project (https://github.com/diofant/diofant)
-are licensed as:
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
 
-Copyright (c) 2006-2018 SymPy Development Team,
-              2013-2023 Sergey B Kirpichev
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
 
-All rights reserved.
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
 
-  a. Redistributions of source code must retain the above copyright notice,
-     this list of conditions and the following disclaimer.
-  b. Redistributions in binary form must reproduce the above copyright
-     notice, this list of conditions and the following disclaimer in the
-     documentation and/or other materials provided with the distribution.
-  c. Neither the name of Diofant or SymPy nor the names of its contributors
-     may be used to endorse or promote products derived from this software
-     without specific prior written permission.
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
 
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
-ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
-LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
-OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
-DAMAGE.
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
 
---------------------------------------------------------------------------------
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
 
-Submodules taken from the multipledispatch project (https://github.com/mrocklin/multipledispatch)
-are licensed as:
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
 
-Copyright (c) 2014 Matthew Rocklin
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
 
-All rights reserved.
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
 
-  a. Redistributions of source code must retain the above copyright notice,
-     this list of conditions and the following disclaimer.
-  b. Redistributions in binary form must reproduce the above copyright
-     notice, this list of conditions and the following disclaimer in the
-     documentation and/or other materials provided with the distribution.
-  c. Neither the name of multipledispatch nor the names of its contributors
-     may be used to endorse or promote products derived from this software
-     without specific prior written permission.
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
 
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
-ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
-LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
-OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
-DAMAGE.
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
 
---------------------------------------------------------------------------------
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
 
-The files under the directory sympy/parsing/autolev/tests/pydy-example-repo
-are directly copied from PyDy project and are licensed as:
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
 
-Copyright (c) 2009-2023, PyDy Authors
-All rights reserved.
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
 
-* Redistributions of source code must retain the above copyright
-  notice, this list of conditions and the following disclaimer.
-* Redistributions in binary form must reproduce the above copyright
-  notice, this list of conditions and the following disclaimer in the
-  documentation and/or other materials provided with the distribution.
-* Neither the name of this project nor the names of its contributors may be
-  used to endorse or promote products derived from this software without
-  specific prior written permission.
+   END OF TERMS AND CONDITIONS
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL PYDY AUTHORS BE LIABLE FOR ANY DIRECT,
-INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
-BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
-LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
-OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
-ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+   Copyright 2025 materialx-lib contributors
 
---------------------------------------------------------------------------------
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
 
-The files under the directory sympy/parsing/latex 
-are directly copied from latex2sympy project and are licensed as:
+       http://www.apache.org/licenses/LICENSE-2.0
 
-Copyright 2016, latex2sympy
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-</details>
-
-### threadpoolctl 3.6.0
-
-Licence: BSD License
-Project: https://github.com/joblib/threadpoolctl
-
-<details><summary>LICENSE</summary>
-
-```
-Copyright (c) 2019, threadpoolctl contributors
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-    * Redistributions of source code must retain the above copyright notice,
-      this list of conditions and the following disclaimer.
-    * Redistributions in binary form must reproduce the above copyright
-      notice, this list of conditions and the following disclaimer in the
-      documentation and/or other materials provided with the distribution.
-    * Neither the name of copyright holder nor the names of its contributors
-      may be used to endorse or promote products derived from this software
-      without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
 ```
 
 </details>
@@ -13854,6 +14693,39 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 </details>
 
+### truststore 0.10.5
+
+Licence: MIT
+Project: https://truststore.readthedocs.io
+
+<details><summary>LICENSE</summary>
+
+```
+The MIT License (MIT)
+
+Copyright (c) 2022 Seth Michael Larson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+</details>
+
 ### typer 0.27.2
 
 Licence: MIT
@@ -13883,6 +14755,38 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+```
+
+</details>
+
+### typing-inspect 0.9.0
+
+Licence: MIT License
+Project: https://github.com/ilevkivskyi/typing_inspect
+
+<details><summary>LICENSE</summary>
+
+```
+The MIT License (MIT)
+
+Copyright (c) 2017-2019 Ivan Levkivskyi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
 </details>
@@ -14673,6 +15577,43 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
 </details>
+
+### wrapt 2.5.2
+
+Licence: BSD-2-Clause
+Project: https://github.com/GrahamDumpleton/wrapt
+
+<details><summary>LICENSE</summary>
+
+```
+Copyright (c) 2013-2026, Graham Dumpleton
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+```
+
+</details>
+
 
 ## Bundled front-end libraries
 
