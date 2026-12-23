@@ -15,7 +15,10 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   STEP/3MF companions (those only come from `build123d.export_stl`).
 
 ### Changed
-- `ezpy2stl.spec` collects `manifold3d` and `numpy`.
+- `ezpy2stl.spec` collects `manifold3d`, `numpy` and `sklearn`. build123d 0.13
+  imports scikit-learn, whose `array_api_compat.numpy.fft` module PyInstaller
+  missed, so the bundle failed its import smoke test. `build_app.sh` now
+  smoke-tests `manifold3d` too.
 - `THIRD_PARTY_NOTICES.md` is stale (it also predates earlier dependency
   bumps): regenerate it on the Mac that builds the app.
 

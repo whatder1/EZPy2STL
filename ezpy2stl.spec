@@ -41,7 +41,7 @@ hiddenimports = [
 # hidden imports, native binaries, or bundled data files that static
 # analysis would otherwise miss.
 for pkg in ('build123d', 'OCP', 'webview', 'lib3mf', 'PIL', 'potrace', 'certifi',
-            'manifold3d', 'numpy'):
+            'manifold3d', 'numpy', 'sklearn'):
     pkg_datas, pkg_binaries, pkg_hiddenimports = collect_all(pkg)
     datas += pkg_datas
     binaries += pkg_binaries
