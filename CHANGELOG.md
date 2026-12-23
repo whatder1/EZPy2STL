@@ -5,20 +5,7 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
-### Changed
-- US spelling throughout ("license", "center", "color"), including the
-  generated `THIRD_PARTY_NOTICES.md` headings; regenerate it on the Mac.
-- `ezpy2stl.spec` no longer collects scikit-learn: build123d 0.14 stopped
-  needing it, so it is not installed and the entry only logged warnings.
-- The .app no longer bundles numpy's test suites (about
-  800 data files and thousands of test modules nothing imports at run time).
-
-### Fixed
-- The .app could build but quit ~10 s after launch ("Server did not start"):
-  anyio's asyncio backend (loaded by name at runtime) was missing from the
-  bundle, so every sync endpoint including `/healthz` returned a 500. The spec
-  now collects `anyio` itself instead of relying on a PyInstaller contrib hook,
-  and a failed startup logs the last `/healthz` problem.
+## [0.9.0]
 
 ### Added
 - **Mesh scripts.** `manifold3d` and `numpy` are now dependencies and are
@@ -30,10 +17,24 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   STEP/3MF companions (those only come from `build123d.export_stl`).
 
 ### Changed
-- `ezpy2stl.spec` collects `manifold3d`, `numpy` and `sklearn`. build123d 0.13
-  imports scikit-learn, whose `array_api_compat.numpy.fft` module PyInstaller
-  missed, so the bundle failed its import smoke test. `build_app.sh` now
-  smoke-tests `manifold3d` too.
+- build123d is now limited to `>=0.14.0,<0.15`.
+- US spelling throughout ("license", "center", "color"), including the
+  generated `THIRD_PARTY_NOTICES.md`, which is regenerated for all current
+  dependencies.
+- `ezpy2stl.spec` no longer collects scikit-learn (build123d 0.14 stopped
+  needing it), and the .app no longer bundles numpy's test suites (about
+  800 data files and thousands of test modules nothing imports at run time).
+- `build_app.sh`'s smoke test now also checks `manifold3d` and the anyio
+  backend.
+
+### Fixed
+- The .app could build but quit ~10 s after launch ("Server did not start"):
+  anyio's asyncio backend (loaded by name at runtime) was missing from the
+  bundle, so every sync endpoint including `/healthz` returned a 500. The spec
+  now collects `anyio` itself instead of relying on a PyInstaller contrib hook,
+  and a failed startup logs the last `/healthz` problem.
+- `tools/generate_notices.py` refuses to run off macOS (it would silently drop
+  macOS-only packages) and labels packages whose license is only in a file.
 
 ## [0.8.2]
 
