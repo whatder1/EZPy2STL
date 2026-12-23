@@ -41,16 +41,16 @@ hiddenimports = [
 # hidden imports, native binaries, or bundled data files that static
 # analysis would otherwise miss.
 for pkg in ('build123d', 'OCP', 'webview', 'lib3mf', 'PIL', 'potrace', 'certifi',
-            'manifold3d', 'numpy', 'sklearn',
+            'manifold3d', 'numpy',
             # anyio loads its asyncio backend by string name at runtime. The
             # contrib hook that normally finds it does not run if the build
             # venv's pyinstaller-hooks-contrib install is damaged, and then
             # every sync endpoint (even /healthz) fails in the frozen app.
             'anyio'):
-    if pkg in ('numpy', 'sklearn'):
-        # These two ship thousands of test modules/data files that nothing
+    if pkg == 'numpy':
+        # numpy ships thousands of test modules/data files that nothing
         # imports at run time; collecting them only slows the build. (Not
-        # numpy.testing, which scipy/sklearn do import.)
+        # numpy.testing, which scipy imports.)
         pkg_datas, pkg_binaries, pkg_hiddenimports = collect_all(
             pkg,
             filter_submodules=lambda name: '.tests' not in name and not name.endswith('.conftest'),
