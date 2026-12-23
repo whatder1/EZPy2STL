@@ -41,7 +41,7 @@ then visit `http://127.0.0.1:8000` (the desktop app picks a free port on its own
 ./build_app.sh
 ```
 
-This installs PyInstaller, then freezes build123d/OCP, pywebview, FastAPI, and the frontend into `dist/EZPy2STL.app`.
+This installs PyInstaller, then freezes build123d/OCP, manifold3d/numpy, pywebview, FastAPI, and the frontend into `dist/EZPy2STL.app`.
 
 To also produce a drag-to-Applications disk image:
 
@@ -61,7 +61,7 @@ If cloning strips the executable bit off the shell scripts, restore it with `chm
 
 ## Keeping dependencies up to date
 
-Everything is pinned in `pyproject.toml` / `uv.lock`. Add a new dependency to `pyproject.toml`, run `uv lock`, and if it ships native code or data files, add it to the `collect_all(...)` list in `ezpy2stl.spec` (this is how `lib3mf`, `PIL` and `potrace` are bundled). Three ways to stay current as build123d, pywebview, FastAPI, and PyInstaller release new versions:
+Everything is pinned in `pyproject.toml` / `uv.lock`. Add a new dependency to `pyproject.toml`, run `uv lock`, and if it ships native code or data files, add it to the `collect_all(...)` list in `ezpy2stl.spec` (this is how `lib3mf`, `PIL`, `potrace`, `manifold3d` and `numpy` are bundled). Three ways to stay current as build123d, pywebview, FastAPI, and PyInstaller release new versions:
 
 1. **Automatic (already set up):** `.github/dependabot.yml` has GitHub check weekly for new versions of everything in `pyproject.toml`/`uv.lock`, and open a pull request per update. It also watches the versions pinned in the GitHub Actions workflow.
 
@@ -105,6 +105,7 @@ Everything is pinned in `pyproject.toml` / `uv.lock`. Add a new dependency to `p
   - `# [choice: blank|text|image] hint` turns a string constant into a **dropdown** of those values.
   - `# [when LID_ART=text] hint` shows that row only while `LID_ART` equals `text` (works with dropdowns and True/False switches), so unused settings disappear.
 - `pillow` and `potracer` are bundled, so scripts can load PNG/JPG files and trace them into vector shapes (the card-box generator's `LID_IMAGE` option uses this).
+- **Mesh scripts (numpy + manifold3d).** build123d is a solid-CAD kernel, which is slow for faceted shapes such as knurling, helical threads or lattices (tens of thousands of tiny planar faces). For those, a script can build the model with [manifold3d](https://github.com/elalish/manifold) mesh booleans (the same approach OpenSCAD takes) and write a binary STL itself. Both `manifold3d` and `numpy` are bundled, and the app picks the STL up like any other output. `tests/fixtures/mesh_example.py` is a small working example, including an STL writer you can copy. Caveats: the automatic STEP/3MF companions only exist for scripts that go through `build123d.export_stl`, so a mesh script yields STL only; and manifold3d 3.x and 4.x name the segment-count argument differently, so pass it positionally (`Manifold.sphere(r, 24)`) to run on both.
 - Logs: `~/Library/Logs/EZPy2STL/app.log`. Include it when reporting a bug.
 
 ## Known limitations
@@ -145,7 +146,7 @@ Copyright (C) 2026 Eli Nussbaum.
 
 EZPy2STL is free software, released under the **GNU General Public License, version 2 or (at your option) any later version** (GPL-2.0-or-later). See [`LICENSE`](LICENSE).
 
-It bundles third-party packages under their own licenses, including build123d and OCP (Apache-2.0), potracer (GPLv2+), Pillow (MIT-CMU) and lib3mf (BSD). Full licence texts for every bundled package are in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), which is also copied into the `.app`. Regenerate it whenever dependencies change (it reads the packages installed in your environment, so run it from the one you build with):
+It bundles third-party packages under their own licenses, including build123d and OCP (Apache-2.0), manifold3d (Apache-2.0), numpy (BSD), potracer (GPLv2+), Pillow (MIT-CMU) and lib3mf (BSD). Full licence texts for every bundled package are in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), which is also copied into the `.app`. Regenerate it whenever dependencies change (it reads the packages installed in your environment, so run it from the one you build with):
 
 ```bash
 uv sync --extra build
