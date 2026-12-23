@@ -8,9 +8,9 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 ### Changed
 - US spelling throughout ("license", "center", "color"), including the
   generated `THIRD_PARTY_NOTICES.md` headings; regenerate it on the Mac.
-
-### Changed
-- The .app no longer bundles numpy's and scikit-learn's test suites (about
+- `ezpy2stl.spec` no longer collects scikit-learn: build123d 0.14 stopped
+  needing it, so it is not installed and the entry only logged warnings.
+- The .app no longer bundles numpy's test suites (about
   800 data files and thousands of test modules nothing imports at run time).
 
 ### Fixed
@@ -34,8 +34,6 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   imports scikit-learn, whose `array_api_compat.numpy.fft` module PyInstaller
   missed, so the bundle failed its import smoke test. `build_app.sh` now
   smoke-tests `manifold3d` too.
-- `THIRD_PARTY_NOTICES.md` is stale (it also predates earlier dependency
-  bumps): regenerate it on the Mac that builds the app.
 
 ## [0.8.2]
 
