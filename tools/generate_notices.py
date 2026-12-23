@@ -77,7 +77,16 @@ def licence_label(md):
     if cls:
         return "; ".join(cls)
     return lic if lic and len(lic) < 80 and "\n" not in lic else (
-        "see licence text below" if lic else "UNKNOWN - check manually")
+        "see licence text below" if lic else None)
+
+
+def label_for(dist):
+    """licence_label, falling back to the licence file shipped in the package."""
+    label = licence_label(dist.metadata)
+    if label:
+        return label
+    return ("see licence text below" if licence_texts(dist)
+            else "UNKNOWN - check manually")
 
 
 def licence_texts(dist):
@@ -115,6 +124,12 @@ def vendored_lines():
 
 
 def main():
+    # The .app is built on macOS, and pip/uv install macOS-only packages (pyobjc,
+    # macholib, ...) only there. Run elsewhere, this would quietly drop them
+    # from the notices.
+    if sys.platform != "darwin" and "--force" not in sys.argv:
+        sys.exit("Run this on the Mac that builds the app (it reads the packages "
+                 "installed in the current environment). Use --force to override.")
     pkgs = closure(project_requirements())
     lines = [
         "# Third-party notices", "",
@@ -129,12 +144,12 @@ def main():
     rows = sorted(pkgs.values(), key=lambda e: e["dist"].metadata["Name"].lower())
     for e in rows:
         md = e["dist"].metadata
-        lines.append(f"| {md['Name']} | {e['dist'].version} | {licence_label(md).replace('|', '/')} |")
+        lines.append(f"| {md['Name']} | {e['dist'].version} | {label_for(e['dist']).replace('|', '/')} |")
     lines += ["", "## Full texts", ""]
     for e in rows:
         d, md = e["dist"], e["dist"].metadata
         lines += [f"### {md['Name']} {d.version}", "",
-                  f"Licence: {licence_label(md)}"]
+                  f"Licence: {label_for(d)}"]
         url = md.get("Home-page") or next(
             (u.split(",", 1)[-1].strip() for u in md.get_all("Project-URL") or []), "")
         if url:
@@ -146,7 +161,7 @@ def main():
     lines += vendored_lines()
     OUT.write_text("\n".join(lines))
     unknown = [e["dist"].metadata["Name"] for e in rows
-               if "UNKNOWN" in licence_label(e["dist"].metadata)]
+               if "UNKNOWN" in label_for(e["dist"])]
     print(f"wrote {OUT} ({len(pkgs)} packages)")
     if unknown:
         print("licence not detected for:", ", ".join(unknown))
