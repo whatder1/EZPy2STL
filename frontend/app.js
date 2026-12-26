@@ -5,7 +5,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { STLLoader } from 'three/addons/loaders/STLLoader.js';
 
 import { parseParams, formatParamLabel, formatParamLine, isFilePathParam, displayComment,
-    parseChoices, isParamVisible } from
+    parseChoices, isParamVisible, pathForScript } from
     './params.js';
 
 
@@ -989,17 +989,18 @@ function renderParamsPanel() {
                 }
 
                 // The value is written back into the script as a Python
-                // string literal, so refuse the rare characters that
-                // would break it rather than silently corrupt the line.
-                if (chosen.includes(param.quote) || chosen.includes("\\")) {
+                // string literal, so convert Windows backslashes and refuse
+                // the rare quote character rather than corrupt the line.
+                const chosenPath = pathForScript(chosen, param.quote);
+                if (chosenPath === null) {
                     document.getElementById("output").textContent =
-                        "That path contains a quote or backslash and can't be written into the script safely. Rename the file or move it.";
+                        "That path contains a quote character and can't be written into the script safely. Rename the file or move it.";
                     return;
                 }
 
-                input.value = chosen;
-                input.title = chosen;
-                writeParamValue(param, chosen);
+                input.value = chosenPath;
+                input.title = chosenPath;
+                writeParamValue(param, chosenPath);
             });
 
             controlWrap.appendChild(browse);

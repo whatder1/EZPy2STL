@@ -38,6 +38,9 @@ jobs:
       - name: Python tests
         run: uv run --extra test pytest -q
 
+      - name: Front-end tests
+        run: node --test frontend/params.test.mjs
+
   build:
     needs: test
     runs-on: windows-2025

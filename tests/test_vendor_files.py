@@ -38,7 +38,7 @@ def referenced_vendor_paths():
         f = FRONTEND / rel
         if f.suffix == ".js" and "three" in f.parts:
             for imp in re.findall(r'from\s*["\'](\./[^"\']+)["\']', f.read_text()):
-                paths.add(str((f.parent / imp).resolve().relative_to(FRONTEND)))
+                paths.add((f.parent / imp).resolve().relative_to(FRONTEND).as_posix())
     return paths
 
 

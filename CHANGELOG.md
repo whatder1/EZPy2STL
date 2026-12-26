@@ -12,6 +12,10 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   release. The spec now builds for macOS or Windows, with a Windows icon and a
   bundled `VERSION` file for the update check. Not code-signed.
 
+### Fixed
+- Browse in the Parameters panel now works with Windows paths (it refused any
+  path containing a backslash); they are written with forward slashes.
+
 ### Changed
 - Groundwork for Windows and Linux: per-user data and log folders follow each
   OS's convention (macOS locations are unchanged); "Open in OrcaSlicer" and

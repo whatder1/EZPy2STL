@@ -72,4 +72,4 @@ def test_honeycomb_engraved_hugging_plate(tmp_path):
 
 def test_image_lid_with_honeycomb(tmp_path, logo):
     check(tmp_path, {"HEX_PATTERN": "True", "LID_ART": '"image"',
-                     "LID_IMAGE": f'"{logo}"'}, "CardboxLid_named.stl")
+                     "LID_IMAGE": f'"{logo.as_posix()}"'}, "CardboxLid_named.stl")

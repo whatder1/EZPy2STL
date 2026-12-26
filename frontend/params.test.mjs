@@ -10,7 +10,7 @@ import assert from "node:assert/strict";
 
 import {
     parseParams, formatParamLabel, formatParamLine,
-    isFilePathParam, displayComment, parseChoices, parseWhen, isParamVisible
+    isFilePathParam, displayComment, parseChoices, parseWhen, isParamVisible, pathForScript
 } from "./params.js";
 
 
@@ -242,4 +242,13 @@ test("things that only look numeric are still left alone", () => {
 test("an edited bare-decimal line is written back with the new value", () => {
     const [param] = parseParams("MARGIN = .8  # mm\n");
     assert.equal(formatParamLine(param, 1.25), "MARGIN = 1.25  # mm");
+});
+
+test("a Windows path is written with forward slashes so Python can read it", () => {
+    assert.equal(pathForScript("C:\\Users\\eli\\logo.svg", '"'), "C:/Users/eli/logo.svg");
+});
+
+test("a path that is already fine is unchanged, and a quote is refused", () => {
+    assert.equal(pathForScript("/Users/eli/logo.svg", '"'), "/Users/eli/logo.svg");
+    assert.equal(pathForScript('/Users/eli/a"b.svg', '"'), null);
 });

@@ -116,6 +116,15 @@ export function formatParamLine(param, newValue) {
 }
 
 
+// A picked file path is written into the script as a Python string. Windows
+// paths use backslashes, which Python would read as escapes ("C:\Users" is a
+// syntax error), but Windows Python accepts forward slashes everywhere, so
+// switch to those. Returns null if the path still can't be written safely.
+export function pathForScript(chosen, quote) {
+    const path = String(chosen).replace(/\\/g, "/");
+    return path.includes(quote) ? null : path;
+}
+
 // A string constant gets a "Browse..." button (native file picker) when its
 // name ends in IMAGE / PATH / FILE, or its comment carries a [browse] tag.
 export const FILE_PARAM_NAME = /(IMAGE|PATH|FILE)$/;
