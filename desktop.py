@@ -12,9 +12,18 @@ restriction: the dialogs run in Python and hand back real paths.
 Run with:  uv run python desktop.py
 """
 
+import os
 import runpy
 import sys
 import traceback
+
+# A windowed Windows build (console=False) has no stdout/stderr at all
+# (they are None), which crashes anything that logs or prints, uvicorn
+# included. Give them a harmless sink. A build subprocess started with
+# --run-user-script gets real pipes from its parent, so this leaves it alone.
+for _name in ("stdout", "stderr"):
+    if getattr(sys, _name) is None:
+        setattr(sys, _name, open(os.devnull, "w", encoding="utf-8"))
 
 
 def run_user_script(path: str) -> int:
@@ -55,7 +64,6 @@ if __name__ == "__main__" and len(sys.argv) >= 3 and sys.argv[1] == "--run-user-
 import json
 import logging
 import logging.handlers
-import os
 import socket
 import threading
 import time

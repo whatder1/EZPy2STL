@@ -1,0 +1,93 @@
+# Builds the Windows app (an installer and a zip) on GitHub's Windows runners.
+#
+# Pipeline:
+#   test     -- the Python tests, on Windows
+#   build    -- freezes the app with PyInstaller, smoke-tests it, and makes the
+#               zip plus the Inno Setup installer
+#   release  -- ONLY for a pushed version tag: attaches the two files to the
+#               GitHub Release that build-macos-app.yml creates. It waits for
+#               that release to exist (both workflows start on the same tag).
+#               It is the only job with write access; pull request builds can
+#               never publish.
+#
+# Not code-signed: Windows SmartScreen warns on first run (More info > Run anyway).
+
+name: Build Windows App
+
+on:
+  push:
+    tags:
+      - "v*"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Python tests
+        run: uv run --extra test pytest -q
+
+  build:
+    needs: test
+    runs-on: windows-2025
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Install Inno Setup
+        run: choco install innosetup --no-progress -y
+
+      - name: Build app, zip and installer
+        shell: pwsh
+        run: ./build_windows.ps1
+
+      - name: Keep the files for the release job
+        uses: actions/upload-artifact@v7
+        with:
+          name: EZPy2STL-windows
+          path: |
+            dist/EZPy2STL-*-windows.zip
+            dist/EZPy2STL-*-windows-setup.exe
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: EZPy2STL-windows
+          path: dist
+
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # The macOS workflow creates the release; wait for it (up to ~40 min).
+          for i in $(seq 1 80); do
+            if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then break; fi
+            echo "Waiting for the release $GITHUB_REF_NAME to exist ($i/80)..."
+            sleep 30
+          done
+          gh release view "$GITHUB_REF_NAME" >/dev/null
+          gh release upload "$GITHUB_REF_NAME" dist/EZPy2STL-* --clobber

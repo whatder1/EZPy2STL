@@ -12,7 +12,7 @@ Editing a build123d script normally means round-tripping between an editor, a te
 
 ## Requirements
 
-- macOS is the only platform with a packaged app today. The code itself is now OS-aware (per-user folders, "Open in OrcaSlicer", version lookup), so on Windows or Linux you can run it from source (`uv sync && uv run python desktop.py`; Linux also needs GTK or Qt with WebKit for pywebview). On those systems "Open in OrcaSlicer" looks for the program in the usual places; set `EZPY2STL_SLICER` to its full path if it isn't found. Windows and Linux are untested so far.
+- macOS has the most-tested packaged app; Windows has an untested one (see Windows above). The code itself is now OS-aware (per-user folders, "Open in OrcaSlicer", version lookup), so on Windows or Linux you can run it from source (`uv sync && uv run python desktop.py`; Linux also needs GTK or Qt with WebKit for pywebview). On those systems "Open in OrcaSlicer" looks for the program in the usual places; set `EZPY2STL_SLICER` to its full path if it isn't found. Windows and Linux are untested so far.
 - Python 3.11 to 3.14 (see `requires-python` in `pyproject.toml`). 3.10 was dropped so the lockfile carries one patched version of each package; the 3.10-only versions of Pillow and dnspython were stuck on releases with known vulnerabilities.
 - [uv](https://docs.astral.sh/uv/) for dependency management — this project doesn't use plain `pip`/`venv` directly.
 
@@ -107,6 +107,22 @@ Everything is pinned in `pyproject.toml` / `uv.lock`. Add a new dependency to `p
 - `pillow` and `potracer` are bundled, so scripts can load PNG/JPG files and trace them into vector shapes (the card-box generator's `LID_IMAGE` option uses this).
 - **Mesh scripts (numpy + manifold3d).** build123d is a solid-CAD kernel, which is slow for faceted shapes such as knurling, helical threads or lattices (tens of thousands of tiny planar faces). For those, a script can build the model with [manifold3d](https://github.com/elalish/manifold) mesh booleans (the same approach OpenSCAD takes) and write a binary STL itself. Both `manifold3d` and `numpy` are bundled, and the app picks the STL up like any other output. `tests/fixtures/mesh_example.py` is a small working example, including an STL writer you can copy. Caveats: the automatic STEP/3MF companions only exist for scripts that go through `build123d.export_stl`, so a mesh script yields STL only; and manifold3d 3.x and 4.x name the segment-count argument differently, so pass it positionally (`Manifold.sphere(r, 24)`) to run on both.
 - Logs: `~/Library/Logs/EZPy2STL/app.log` (macOS), `%LOCALAPPDATA%\EZPy2STL\Logs\app.log` (Windows) or `~/.local/state/EZPy2STL/app.log` (Linux). Include it when reporting a bug.
+
+## Windows
+
+An unsigned Windows build comes from `build_windows.ps1` (PyInstaller, then a zip and, if [Inno Setup](https://jrsoftware.org/isinfo.php) is installed, an installer):
+
+```powershell
+# needs uv: https://docs.astral.sh/uv/
+powershell -ExecutionPolicy Bypass -File build_windows.ps1
+```
+
+Output lands in `dist\`: `EZPy2STL-<version>-windows-setup.exe` and `EZPy2STL-<version>-windows.zip`. `.github/workflows/build-windows-app.yml` does the same on GitHub's Windows runners and attaches both files to the release when you push a version tag.
+
+- The app is not code-signed, so SmartScreen warns on first run: **More info > Run anyway**.
+- The window uses Microsoft's WebView2 runtime, which is built into Windows 11 and current Windows 10. If it is missing, install the "Evergreen" runtime from Microsoft.
+- "Open in OrcaSlicer" looks in `Program Files` and on `PATH`; set `EZPY2STL_SLICER` to the full path of `orca-slicer.exe` if it isn't found.
+- This build has not been run on a real Windows machine by the maintainer yet; expect rough edges and please report them with the log (`%LOCALAPPDATA%\EZPy2STL\Logs\app.log`).
 
 ## Known limitations
 

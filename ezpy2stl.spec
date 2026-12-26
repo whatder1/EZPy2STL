@@ -1,6 +1,7 @@
 # -*- mode: python ; coding: utf-8 -*-
 #
-# PyInstaller spec for a self-contained macOS .app bundle, including
+# PyInstaller spec for a self-contained app (a macOS .app bundle, or a
+# Windows folder with EZPy2STL.exe), including
 # build123d/OCP (OpenCascade bindings) rather than shelling out to a
 # real Python interpreter for user scripts.
 #
@@ -17,12 +18,27 @@
 #
 # Build with:  uv run pyinstaller ezpy2stl.spec --noconfirm --clean
 
+import sys
+import tomllib
+from pathlib import Path
+
 from PyInstaller.utils.hooks import collect_all
+
+IS_MAC = sys.platform == 'darwin'
+IS_WINDOWS = sys.platform == 'win32'
+
+# Non-macOS builds have no Info.plist, so the app reads its version (for the
+# update check) from a VERSION file generated here from pyproject.toml.
+_version = tomllib.loads(Path(SPECPATH, 'pyproject.toml').read_text(encoding='utf-8'))['project']['version']
+_version_dir = Path(SPECPATH, 'build', '_version')
+_version_dir.mkdir(parents=True, exist_ok=True)
+(_version_dir / 'VERSION').write_text(_version + '\n', encoding='utf-8')
 
 # LICENSE and THIRD_PARTY_NOTICES.md ship inside the .app so redistributed
 # binaries carry their license texts (regenerate the notices with
 # tools/generate_notices.py whenever dependencies change).
-datas = [('frontend', 'frontend'), ('LICENSE', '.'), ('THIRD_PARTY_NOTICES.md', '.')]
+datas = [('frontend', 'frontend'), ('LICENSE', '.'), ('THIRD_PARTY_NOTICES.md', '.'),
+         (str(_version_dir / 'VERSION'), '.')]
 binaries = []
 hiddenimports = [
     # uvicorn resolves these by string name at runtime (not a static
@@ -89,6 +105,7 @@ exe = EXE(
     # Set to True temporarily if you need a Terminal window showing
     # print()/traceback output while debugging a launch failure.
     console=False,
+    icon='resources/AppIcon.ico' if IS_WINDOWS else None,
 )
 
 coll = COLLECT(
@@ -100,13 +117,14 @@ coll = COLLECT(
     name='EZPy2STL',
 )
 
-app = BUNDLE(
-    coll,
-    name='EZPy2STL.app',
-    icon='resources/AppIcon.icns',
-    bundle_identifier='com.elinussbaum.ezpy2stl',
-    info_plist={
-        'NSHighResolutionCapable': 'True',
-        'CFBundleShortVersionString': '0.9.0',
-    },
-)
+if IS_MAC:
+    app = BUNDLE(
+        coll,
+        name='EZPy2STL.app',
+        icon='resources/AppIcon.icns',
+        bundle_identifier='com.elinussbaum.ezpy2stl',
+        info_plist={
+            'NSHighResolutionCapable': 'True',
+            'CFBundleShortVersionString': '0.9.0',
+        },
+    )

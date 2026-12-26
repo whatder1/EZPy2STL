@@ -5,6 +5,13 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Added
+- **Windows build (untested on real hardware).** `build_windows.ps1` freezes the
+  app with PyInstaller and makes a zip plus an Inno Setup installer; a new
+  workflow builds both on GitHub's Windows runners and attaches them to the
+  release. The spec now builds for macOS or Windows, with a Windows icon and a
+  bundled `VERSION` file for the update check. Not code-signed.
+
 ### Changed
 - Groundwork for Windows and Linux: per-user data and log folders follow each
   OS's convention (macOS locations are unchanged); "Open in OrcaSlicer" and
