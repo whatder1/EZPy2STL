@@ -19,6 +19,8 @@ import sys
 import urllib.request
 from pathlib import Path
 
+from .paths import resource_path
+
 REPO = "whatder1/EZPy2STL"
 LATEST_URL = f"https://api.github.com/repos/{REPO}/releases/latest"
 RELEASES_PREFIX = f"https://github.com/{REPO}/releases/"
@@ -27,18 +29,24 @@ log = logging.getLogger("ezpy2stl.updates")
 
 
 def current_version() -> str | None:
-    """Packaged app: the bundle's Info.plist (the release workflow already
-    checks it against the tag). Dev checkout: pyproject.toml."""
+    """Packaged macOS app: the bundle's Info.plist (the release workflow
+    already checks it against the tag). Other packaged builds: the VERSION
+    file the spec bundles. Dev checkout: pyproject.toml."""
     if getattr(sys, "frozen", False):
-        plist = Path(sys.executable).resolve().parents[1] / "Info.plist"
+        if sys.platform == "darwin":
+            plist = Path(sys.executable).resolve().parents[1] / "Info.plist"
+            try:
+                with open(plist, "rb") as fh:
+                    return plistlib.load(fh).get("CFBundleShortVersionString")
+            except (OSError, ValueError):
+                return None
         try:
-            with open(plist, "rb") as fh:
-                return plistlib.load(fh).get("CFBundleShortVersionString")
-        except (OSError, ValueError):
+            return resource_path("VERSION").read_text(encoding="utf-8").strip() or None
+        except OSError:
             return None
     pyproject = Path(__file__).resolve().parent.parent / "pyproject.toml"
     try:
-        match = re.search(r'^version\s*=\s*"([^"]+)"', pyproject.read_text(), re.M)
+        match = re.search(r'^version\s*=\s*"([^"]+)"', pyproject.read_text(encoding="utf-8"), re.M)
     except OSError:
         return None
     return match.group(1) if match else None

@@ -12,9 +12,18 @@ restriction: the dialogs run in Python and hand back real paths.
 Run with:  uv run python desktop.py
 """
 
+import os
 import runpy
 import sys
 import traceback
+
+# A windowed Windows build (console=False) has no stdout/stderr at all
+# (they are None), which crashes anything that logs or prints, uvicorn
+# included. Give them a harmless sink. A build subprocess started with
+# --run-user-script gets real pipes from its parent, so this leaves it alone.
+for _name in ("stdout", "stderr"):
+    if getattr(sys, _name) is None:
+        setattr(sys, _name, open(os.devnull, "w", encoding="utf-8"))
 
 
 def run_user_script(path: str) -> int:
@@ -55,7 +64,6 @@ if __name__ == "__main__" and len(sys.argv) >= 3 and sys.argv[1] == "--run-user-
 import json
 import logging
 import logging.handlers
-import os
 import socket
 import threading
 import time
@@ -140,7 +148,7 @@ def _load_recent():
         return []
 
     try:
-        paths = json.loads(RECENT_FILES_PATH.read_text())
+        paths = json.loads(RECENT_FILES_PATH.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return []
 
@@ -156,7 +164,7 @@ def _load_recent():
 
 def _save_recent(paths):
     try:
-        RECENT_FILES_PATH.write_text(json.dumps(paths))
+        RECENT_FILES_PATH.write_text(json.dumps(paths), encoding="utf-8")
     except OSError:
         logger.warning("Could not write recent files list", exc_info=True)
 
@@ -217,7 +225,7 @@ class Api:
 
     def _read_path(self, path):
         try:
-            with open(path, "r") as f:
+            with open(path, "r", encoding="utf-8") as f:
                 content = f.read()
         except OSError as exc:
             return {"error": str(exc)}
@@ -241,7 +249,7 @@ class Api:
         once a file has been opened or 'Save As'-d at least once."""
 
         try:
-            with open(path, "w") as f:
+            with open(path, "w", encoding="utf-8") as f:
                 f.write(content)
         except OSError as exc:
             return {"error": str(exc)}
@@ -265,7 +273,7 @@ class Api:
         path = result[0] if isinstance(result, (list, tuple)) else result
 
         try:
-            with open(path, "w") as f:
+            with open(path, "w", encoding="utf-8") as f:
                 f.write(content)
         except OSError as exc:
             return {"error": str(exc)}

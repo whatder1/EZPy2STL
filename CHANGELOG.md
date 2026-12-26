@@ -5,6 +5,28 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Added
+- **Windows build (untested on real hardware).** `build_windows.ps1` freezes the
+  app with PyInstaller and makes a zip plus an Inno Setup installer; a new
+  workflow builds both on GitHub's Windows runners and attaches them to the
+  release. The spec now builds for macOS or Windows, with a Windows icon and a
+  bundled `VERSION` file for the update check. Not code-signed. The Windows
+  build generates its own third-party notices (the committed file covers the
+  macOS packages only).
+
+### Fixed
+- Browse in the Parameters panel now works with Windows paths (it refused any
+  path containing a backslash); they are written with forward slashes.
+
+### Changed
+- Groundwork for Windows and Linux: per-user data and log folders follow each
+  OS's convention (macOS locations are unchanged); "Open in OrcaSlicer" and
+  "open the release page" are OS-aware (`EZPY2STL_SLICER` overrides the
+  slicer path); the packaged version can come from a bundled `VERSION` file;
+  scripts, autosave and file dialogs read and write UTF-8 explicitly, so
+  non-ASCII text survives on Windows; build subprocesses no longer flash a
+  console window on Windows. No change in behavior on macOS.
+
 ## [0.9.0]
 
 ### Added

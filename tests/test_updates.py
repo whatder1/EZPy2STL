@@ -128,11 +128,11 @@ def test_open_page_refuses_without_an_update(client):
 
 def test_open_page_only_opens_the_validated_url(client, monkeypatch):
     opened = []
-    monkeypatch.setattr(main.subprocess, "run", lambda cmd, **kw: opened.append(cmd))
+    monkeypatch.setattr(main.system, "open_url", lambda url: opened.append(url))
     monkeypatch.setattr(main, "_update_info", {"update_available": True, "url": GOOD_URL})
     # a body or query pretending to supply a different URL is ignored
     assert client.post("/open-update-page?url=https://evil.example.com").status_code == 200
-    assert opened == [["open", GOOD_URL]]
+    assert opened == [GOOD_URL]
     monkeypatch.setattr(main, "_update_info",
                         {"update_available": True, "url": "https://evil.example.com/x"})
     assert client.post("/open-update-page").status_code == 404

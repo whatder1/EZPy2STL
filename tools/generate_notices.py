@@ -11,7 +11,9 @@ Run it in the environment you build the .app from, so it matches uv.lock:
     uv sync --extra build
     uv run python tools/generate_notices.py
 
-Re-run it whenever dependencies change, then commit the result.
+Re-run it whenever dependencies change, then commit the result. (The Windows
+build runs it itself with --out build/notices/THIRD_PARTY_NOTICES.md and
+never commits that copy.)
 """
 import re
 import sys
@@ -24,15 +26,24 @@ from packaging.utils import canonicalize_name
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "THIRD_PARTY_NOTICES.md"
-# The .app is macOS-only, so evaluate environment markers as macOS.
-ENV = {"sys_platform": "darwin", "platform_system": "Darwin",
-       "os_name": "posix", "platform_machine": "arm64"}
+if "--out" in sys.argv:                  # e.g. the Windows build's own copy
+    OUT = Path(sys.argv[sys.argv.index("--out") + 1]).resolve()
+# Evaluate environment markers for the platform whose app is being built.
+# The committed THIRD_PARTY_NOTICES.md is for macOS; the Windows build
+# (build_windows.ps1) regenerates its own copy on Windows, because the
+# Windows-only packages (pythonnet and friends) are only installed there.
+if sys.platform == "win32":
+    ENV = {"sys_platform": "win32", "platform_system": "Windows",
+           "os_name": "nt", "platform_machine": "AMD64"}
+else:
+    ENV = {"sys_platform": "darwin", "platform_system": "Darwin",
+           "os_name": "posix", "platform_machine": "arm64"}
 EXTRA_ROOTS = ["pyinstaller"]            # bundled bootloader ships in the .app
 LICENSE_FILE = re.compile(r"(licen[sc]e|copying|notice|authors)", re.I)
 
 
 def project_requirements():
-    data = tomllib.loads((ROOT / "pyproject.toml").read_text())
+    data = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     return list(data["project"]["dependencies"]) + EXTRA_ROOTS
 
 
@@ -95,7 +106,7 @@ def license_texts(dist):
         if LICENSE_FILE.search(f.name) and ".dist-info" in str(f) or \
            LICENSE_FILE.search(f.name) and ".egg-info" in str(f):
             try:
-                text = dist.locate_file(f).read_text(errors="replace").strip()
+                text = dist.locate_file(f).read_text(encoding="utf-8", errors="replace").strip()
             except OSError:
                 continue
             if text:
@@ -116,7 +127,7 @@ def vendored_lines():
              "Copied into `frontend/vendor/` (versions in "
              "`frontend/vendor/README.md`).", ""]
     for lic in sorted(vendor.glob("*/LICENSE*")):
-        text = lic.read_text(errors="replace").strip()
+        text = lic.read_text(encoding="utf-8", errors="replace").strip()
         lines += [f"### {lic.parent.name}", "",
                   f"<details><summary>{lic.name}</summary>", "", "```", text, "```", "",
                   "</details>", ""]
@@ -127,9 +138,10 @@ def main():
     # The .app is built on macOS, and pip/uv install macOS-only packages (pyobjc,
     # macholib, ...) only there. Run elsewhere, this would quietly drop them
     # from the notices.
-    if sys.platform != "darwin" and "--force" not in sys.argv:
-        sys.exit("Run this on the Mac that builds the app (it reads the packages "
-                 "installed in the current environment). Use --force to override.")
+    if sys.platform not in ("darwin", "win32") and "--force" not in sys.argv:
+        sys.exit("Run this on the Mac or Windows PC that builds the app (it reads "
+                 "the packages installed in the current environment). Use --force "
+                 "to override.")
     pkgs = closure(project_requirements())
     lines = [
         "# Third-party notices", "",
@@ -159,7 +171,8 @@ def main():
             lines += [f"<details><summary>{fname}</summary>", "", "```", text, "```", "",
                       "</details>", ""]
     lines += vendored_lines()
-    OUT.write_text("\n".join(lines))
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text("\n".join(lines), encoding="utf-8")
     unknown = [e["dist"].metadata["Name"] for e in rows
                if "UNKNOWN" in label_for(e["dist"])]
     print(f"wrote {OUT} ({len(pkgs)} packages)")
