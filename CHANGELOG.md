@@ -5,6 +5,15 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Changed
+- Groundwork for Windows and Linux: per-user data and log folders follow each
+  OS's convention (macOS locations are unchanged); "Open in OrcaSlicer" and
+  "open the release page" are OS-aware (`EZPY2STL_SLICER` overrides the
+  slicer path); the packaged version can come from a bundled `VERSION` file;
+  scripts, autosave and file dialogs read and write UTF-8 explicitly, so
+  non-ASCII text survives on Windows; build subprocesses no longer flash a
+  console window on Windows. No change in behavior on macOS.
+
 ## [0.9.0]
 
 ### Added

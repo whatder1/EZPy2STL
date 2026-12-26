@@ -138,3 +138,11 @@ def test_auto_exports_step_and_3mf_alongside_stl(fake_build123d):
         "STEP and 3MF, regardless of what the script itself asked for"
     )
     assert result["success"] is True
+
+
+def test_non_ascii_script_text_round_trips():
+    """Windows' default text encoding is not UTF-8; scripts with a degree
+    sign or an accented name must still run and print correctly."""
+    result = build_script('open("box.stl", "w").write("x")\nprint("45\\u00b0 caf\\u00e9")\n# comment: 45\u00b0 caf\u00e9', timeout=10)
+    assert result["success"] is True
+    assert "45\u00b0 caf\u00e9" in result["stdout"]

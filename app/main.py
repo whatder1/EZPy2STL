@@ -1,5 +1,4 @@
 from pathlib import Path
-import subprocess
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
@@ -8,7 +7,7 @@ from pydantic import BaseModel
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from .executor import build_script, WORKSPACE
-from . import updates
+from . import system, updates
 from .paths import resource_path
 
 
@@ -82,8 +81,8 @@ def open_update_page():
     if not info.get("update_available") or not url.startswith(updates.RELEASES_PREFIX):
         raise HTTPException(status_code=404, detail="No update to open")
     try:
-        subprocess.run(["open", url], capture_output=True, timeout=10, check=True)
-    except (FileNotFoundError, subprocess.SubprocessError):
+        system.open_url(url)
+    except RuntimeError:
         raise HTTPException(status_code=500, detail="Could not open the browser")
     return {"ok": True}
 
@@ -101,7 +100,7 @@ def get_autosave():
         return {"content": None}
 
     try:
-        return {"content": AUTOSAVE_PATH.read_text()}
+        return {"content": AUTOSAVE_PATH.read_text(encoding="utf-8")}
     except OSError:
         return {"content": None}
 
@@ -109,7 +108,7 @@ def get_autosave():
 @app.post("/autosave")
 def post_autosave(request: AutosaveRequest):
     WORKSPACE.mkdir(parents=True, exist_ok=True)
-    AUTOSAVE_PATH.write_text(request.script)
+    AUTOSAVE_PATH.write_text(request.script, encoding="utf-8")
     return {"success": True}
 
 
@@ -176,31 +175,9 @@ def open_in_slicer(name: str):
     if path is None or not path.exists():
         raise HTTPException(status_code=404, detail="Unknown or missing file")
 
-    # macOS-only: hands the file to OrcaSlicer the same way double-clicking
-    # it in Finder would (if OrcaSlicer is set as the default handler, this
-    # isn't even strictly needed -- but naming it explicitly avoids relying
-    # on a file-association default that might point elsewhere).
     try:
-        result = subprocess.run(
-            ["open", "-a", "OrcaSlicer", str(path)],
-            capture_output=True,
-            text=True,
-            timeout=10,
-        )
-    except FileNotFoundError:
-        raise HTTPException(
-            status_code=500,
-            detail="'open' command not found -- this endpoint only works on macOS.",
-        )
-
-    if result.returncode != 0:
-        raise HTTPException(
-            status_code=500,
-            detail=(
-                "Could not launch OrcaSlicer. Make sure it's installed as "
-                "an Application named 'OrcaSlicer'. "
-                f"({result.stderr.strip()})"
-            ),
-        )
+        system.open_in_slicer(path)
+    except system.SlicerError as exc:
+        raise HTTPException(status_code=500, detail=str(exc))
 
     return {"success": True}
