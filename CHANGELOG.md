@@ -10,7 +10,9 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   app with PyInstaller and makes a zip plus an Inno Setup installer; a new
   workflow builds both on GitHub's Windows runners and attaches them to the
   release. The spec now builds for macOS or Windows, with a Windows icon and a
-  bundled `VERSION` file for the update check. Not code-signed.
+  bundled `VERSION` file for the update check. Not code-signed. The Windows
+  build generates its own third-party notices (the committed file covers the
+  macOS packages only).
 
 ### Fixed
 - Browse in the Parameters panel now works with Windows paths (it refused any

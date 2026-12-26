@@ -37,7 +37,11 @@ _version_dir.mkdir(parents=True, exist_ok=True)
 # LICENSE and THIRD_PARTY_NOTICES.md ship inside the .app so redistributed
 # binaries carry their license texts (regenerate the notices with
 # tools/generate_notices.py whenever dependencies change).
-datas = [('frontend', 'frontend'), ('LICENSE', '.'), ('THIRD_PARTY_NOTICES.md', '.'),
+# The Windows build generates its own notices (build_windows.ps1) because the
+# Windows-only packages are not in the committed macOS file.
+_win_notices = Path(SPECPATH, 'build', 'notices', 'THIRD_PARTY_NOTICES.md')
+_notices = str(_win_notices) if IS_WINDOWS and _win_notices.exists() else 'THIRD_PARTY_NOTICES.md'
+datas = [('frontend', 'frontend'), ('LICENSE', '.'), (_notices, '.'),
          (str(_version_dir / 'VERSION'), '.')]
 binaries = []
 hiddenimports = [

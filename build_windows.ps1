@@ -12,6 +12,10 @@ Write-Host "Installing build-time dependencies (PyInstaller)..."
 uv sync --extra build
 if ($LASTEXITCODE -ne 0) { throw "uv sync failed" }
 
+Write-Host "`nGenerating the Windows third-party notices (includes the Windows-only packages)..."
+uv run python tools/generate_notices.py --out build/notices/THIRD_PARTY_NOTICES.md
+if ($LASTEXITCODE -ne 0) { throw "Generating the notices failed" }
+
 Write-Host "`nBuilding EZPy2STL..."
 uv run pyinstaller ezpy2stl.spec --noconfirm --clean
 if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed" }

@@ -1,10 +1,10 @@
 # EZPy2STL
 
-A local macOS app for iterating on [build123d](https://build123d.readthedocs.io/) Python scripts: edit a script, see the resulting model in a 3D viewer oriented the way it'll sit on a print bed, tweak the script's top-level constants through an auto-generated parameter panel, build, then download the generated files (STL, plus STEP/3MF) or send them straight to OrcaSlicer.
+A local desktop app (macOS, plus an experimental Windows build) for iterating on [build123d](https://build123d.readthedocs.io/) Python scripts: edit a script, see the resulting model in a 3D viewer oriented the way it'll sit on a print bed, tweak the script's top-level constants through an auto-generated parameter panel, build, then download the generated files (STL, plus STEP/3MF) or send them straight to OrcaSlicer.
 
 It runs two ways:
 - **From source**, as a FastAPI backend with a native window (via [pywebview](https://pywebview.flowrl.com/)) — this is the normal development setup.
-- **As a standalone `.app`**, with build123d/OCP frozen in via PyInstaller, so it runs without a Python environment installed at all.
+- **As a standalone app** (a macOS `.app`, or a Windows installer/zip), with build123d/OCP frozen in via PyInstaller, so it runs without a Python environment installed at all.
 
 ## Why it exists
 
@@ -12,7 +12,7 @@ Editing a build123d script normally means round-tripping between an editor, a te
 
 ## Requirements
 
-- macOS has the most-tested packaged app; Windows has an untested one (see Windows above). The code itself is now OS-aware (per-user folders, "Open in OrcaSlicer", version lookup), so on Windows or Linux you can run it from source (`uv sync && uv run python desktop.py`; Linux also needs GTK or Qt with WebKit for pywebview). On those systems "Open in OrcaSlicer" looks for the program in the usual places; set `EZPY2STL_SLICER` to its full path if it isn't found. Windows and Linux are untested so far.
+- macOS has the most-tested packaged app; Windows has an untested one (see the Windows section below). The code itself is now OS-aware (per-user folders, "Open in OrcaSlicer", version lookup), so on Windows or Linux you can run it from source (`uv sync && uv run python desktop.py`; Linux also needs GTK or Qt with WebKit for pywebview). On those systems "Open in OrcaSlicer" looks for the program in the usual places; set `EZPY2STL_SLICER` to its full path if it isn't found. Windows and Linux are untested so far.
 - Python 3.11 to 3.14 (see `requires-python` in `pyproject.toml`). 3.10 was dropped so the lockfile carries one patched version of each package; the 3.10-only versions of Pillow and dnspython were stuck on releases with known vulnerabilities.
 - [uv](https://docs.astral.sh/uv/) for dependency management — this project doesn't use plain `pip`/`venv` directly.
 
@@ -65,7 +65,7 @@ Everything is pinned in `pyproject.toml` / `uv.lock`. Add a new dependency to `p
 
 1. **Automatic (already set up):** `.github/dependabot.yml` has GitHub check weekly for new versions of everything in `pyproject.toml`/`uv.lock`, and open a pull request per update. It also watches the versions pinned in the GitHub Actions workflow.
 
-   **Before merging any Dependabot PR:** `.github/workflows/build-macos-app.yml` now runs a build-only check (no release published) on every PR that touches `pyproject.toml`, `uv.lock`, `ezpy2stl.spec`, or the app/frontend code — so a red X on the PR means don't merge it, something broke. But CI passing isn't the same as verified working: pull the branch and run the same steps yourself before trusting it —
+   **Before merging any Dependabot PR:** `.github/workflows/build-macos-app.yml` (and `build-windows-app.yml`) now run a build-only check (no release published) on every PR that touches `pyproject.toml`, `uv.lock`, `ezpy2stl.spec`, or the app/frontend code — so a red X on the PR means don't merge it, something broke. But CI passing isn't the same as verified working: pull the branch and run the same steps yourself before trusting it —
    ```bash
    git fetch origin
    git checkout <dependabot-branch-name>
@@ -93,13 +93,15 @@ Everything is pinned in `pyproject.toml` / `uv.lock`. Add a new dependency to `p
 - `app/paths.py` — resolves file paths correctly whether running from source or from inside the frozen `.app` (bundled resources vs. a writable per-user data directory).
 - `desktop.py` — the native app entry point: starts the FastAPI server in a background thread, opens a pywebview window pointing at it, and exposes native Open/Save dialogs to the frontend via `window.pywebview.api`.
 - `frontend/` — the UI itself: script editor, an auto-detected parameter panel (built from any `NAME = value  # comment` lines in the loaded script), a Three.js viewer, the file list/download/OrcaSlicer controls, and a View menu (toolbar) for showing/hiding any of those panels. `frontend/vendor/` holds the bundled third-party libraries.
-- `ezpy2stl.spec` — the PyInstaller spec for the standalone `.app`.
-- `resources/AppIcon.icns` — the app icon.
+- `app/system.py` — the OS-specific bits: opening a URL, and handing a file to OrcaSlicer.
+- `ezpy2stl.spec` — the PyInstaller spec for the standalone app (a `.app` on macOS, a folder with `EZPy2STL.exe` on Windows).
+- `build_windows.ps1`, `installer/ezpy2stl.iss` — the Windows build and its Inno Setup installer.
+- `resources/AppIcon.icns`, `resources/AppIcon.ico` — the app icon (macOS, Windows).
 
 ## Running scripts: workspace, files and images
 
 - Scripts run with their working directory set to a dedicated workspace folder (in the packaged app: `~/Library/Application Support/EZPy2STL/workspace` on macOS, `%LOCALAPPDATA%\EZPy2STL\workspace` on Windows, `~/.local/share/EZPy2STL/workspace` on Linux), not next to the `.py` file. Output files (`*.stl`, `*.step`, `*.3mf`) written there appear in the file list.
-- **Use full paths for any input file** a script reads (an SVG, PNG or JPG for example), e.g. `"/Users/you/Documents/logo.svg"`. A bare filename only works if the file is in the workspace folder.
+- **Use full paths for any input file** a script reads (an SVG, PNG or JPG for example), e.g. `"/Users/you/Documents/logo.svg"` (on Windows, Browse writes `C:/Users/you/...` with forward slashes; if you type a path by hand, use forward slashes or a raw string). A bare filename only works if the file is in the workspace folder.
 - Parameters that hold a file path (names ending in `IMAGE`, `PATH` or `FILE`, or a `[browse]` tag in the comment) get a **Browse...** button in the Parameters panel. It needs the desktop app; in a plain browser tab, paste a full path.
 - Two more comment tags shape the Parameters panel (they're ordinary `#` comments, so the script still runs anywhere):
   - `# [choice: blank|text|image] hint` turns a string constant into a **dropdown** of those values.
@@ -126,9 +128,9 @@ Output lands in `dist\`: `EZPy2STL-<version>-windows-setup.exe` and `EZPy2STL-<v
 
 ## Known limitations
 
-- macOS only, by design of the current tooling.
-- Ad-hoc signed only, not notarized — see the Gatekeeper note above.
-- **Security scope, stated plainly:** the backend executes arbitrary Python you give it, with your full user-account permissions. That's an acceptable trade-off for a single-user local tool bound to `127.0.0.1` — never expose this past localhost without adding real authentication first. Mitigations in place: it listens only on localhost on a random port, refuses any request whose `Host` header isn't localhost (blocks DNS-rebinding from web pages), serves only files the last build produced, and loads no third-party scripts. It does **not** authenticate other programs running as you on the same Mac.
+- Packaged builds exist for macOS and (experimental, untested on real hardware) Windows. There is no packaged Linux app; run from source there.
+- Ad-hoc signed only on macOS (not notarized — see the Gatekeeper note above), and not signed at all on Windows (SmartScreen warns).
+- **Security scope, stated plainly:** the backend executes arbitrary Python you give it, with your full user-account permissions. That's an acceptable trade-off for a single-user local tool bound to `127.0.0.1` — never expose this past localhost without adding real authentication first. Mitigations in place: it listens only on localhost on a random port, refuses any request whose `Host` header isn't localhost (blocks DNS-rebinding from web pages), serves only files the last build produced, and loads no third-party scripts. It does **not** authenticate other programs running as you on the same computer.
 - No script version history. Unsaved editor changes are autosaved and offered back on next launch, but that is a safety net, not history: use Save/Save As.
 - Every "Build" click in the frozen `.app` re-imports the full FastAPI/pywebview stack before running your script (a side effect of the self-relaunch approach above), so builds are somewhat slower there than in dev mode.
 
@@ -143,7 +145,7 @@ CI runs both on every pull request and tag.
 
 ## Releases and versioning
 
-`.github/workflows/build-macos-app.yml` builds `EZPy2STL.app` + `.dmg` on GitHub's macOS runners (currently `macos-15`; GitHub retires old runner images, so expect to bump this label now and then) and attaches them to a GitHub Release whenever you push a version tag. Pull requests get tests plus a build-only check with no release. A tag build first checks that the tag matches the version in `pyproject.toml` and `ezpy2stl.spec` and that `CHANGELOG.md` has a section for it, then publishes the `.dmg` with that section as the release notes. Only the final publish step has write access.
+`.github/workflows/build-windows-app.yml` does the same job for Windows (tests, then the installer and zip) and adds its two files to that same release; its notices are generated on the Windows runner, since the committed `THIRD_PARTY_NOTICES.md` covers the macOS packages. The rest of this section describes the macOS workflow, `.github/workflows/build-macos-app.yml`, which builds `EZPy2STL.app` + `.dmg` on GitHub's macOS runners (currently `macos-15`; GitHub retires old runner images, so expect to bump this label now and then) and attaches them to a GitHub Release whenever you push a version tag. Pull requests get tests plus a build-only check with no release. A tag build first checks that the tag matches the version in `pyproject.toml` and `ezpy2stl.spec` and that `CHANGELOG.md` has a section for it, then publishes the `.dmg` with that section as the release notes. Only the final publish step has write access.
 
 Each push that should ship gets its own version: bump `version` in `pyproject.toml`, `CFBundleShortVersionString` in `ezpy2stl.spec`, and add an entry to `CHANGELOG.md`, then:
 
@@ -175,6 +177,6 @@ The "or later" wording matters: Apache-2.0 code is only compatible with GPL vers
 
 On launch the app asks GitHub whether a newer release exists and, if so,
 shows a banner with a Download button (it opens the release page; you
-install the new DMG as usual). It makes one request to `api.github.com`
+install the new DMG or Windows installer as usual). It makes one request to `api.github.com`
 and sends nothing identifying. To turn it off, launch with
 `EZPY2STL_NO_UPDATE_CHECK=1`.
