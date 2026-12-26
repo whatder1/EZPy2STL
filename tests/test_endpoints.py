@@ -14,7 +14,7 @@ from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from app import executor, main  # noqa: E402
+from app import executor, main, system  # noqa: E402
 
 
 @pytest.fixture()
@@ -116,8 +116,9 @@ def test_open_in_slicer_hands_only_the_built_file_to_orcaslicer(
         returncode = 0
         stderr = ""
 
+    monkeypatch.setattr(system, "_platform", lambda: "mac")
     monkeypatch.setattr(
-        main.subprocess, "run", lambda args, **kw: calls.append(args) or Done()
+        system.subprocess, "run", lambda args, **kw: calls.append(args) or Done()
     )
 
     assert client.post("/open-in-slicer/box.stl").json() == {"success": True}

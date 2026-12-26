@@ -1,3 +1,4 @@
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -74,6 +75,12 @@ except Exception as _ezpy2stl_setup_error:
 '''
 
 
+# On Windows, don't flash a console window for each build.
+_NO_WINDOW = (
+    {"creationflags": subprocess.CREATE_NO_WINDOW} if sys.platform == "win32" else {}
+)
+
+
 def _script_subprocess_args(script_path: Path) -> list[str]:
 
     if is_frozen():
@@ -116,11 +123,12 @@ def build_script(script: str, timeout: float = 120):
     WORKSPACE.mkdir(parents=True, exist_ok=True)
 
     helper_path = WORKSPACE / "_ezpy2stl_auto_export.py"
-    helper_path.write_text(_AUTO_EXPORT_HELPER_SOURCE)
+    helper_path.write_text(_AUTO_EXPORT_HELPER_SOURCE, encoding="utf-8")
 
     script_path = WORKSPACE / "model.py"
     script_path.write_text(
-        f'exec(open(r"{helper_path}").read())\n' + script
+        f'exec(open(r"{helper_path}", encoding="utf-8").read())\n' + script,
+        encoding="utf-8",
     )
 
     # Clear output files left over from a previous build so we only pick
@@ -136,7 +144,11 @@ def build_script(script: str, timeout: float = 120):
             cwd=WORKSPACE,
             capture_output=True,
             text=True,
+            encoding="utf-8",
+            errors="replace",
+            env={**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"},
             timeout=timeout,
+            **_NO_WINDOW,
         )
     except subprocess.TimeoutExpired as exc:
         return {
